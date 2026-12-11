@@ -1,0 +1,549 @@
+{
+  "selection_split": "validation_only",
+  "n_val_envs": 20,
+  "pure": false,
+  "selected_checkpoint": "d2C_s0_e20/best_d2_epoch12.pt",
+  "selected_mean_return": 210.9363298087204,
+  "results": [
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch1.pt",
+      "mean_return": 161.4385232539367,
+      "mean_qos": 0.726,
+      "mean_hard": 0.18433333333333332,
+      "mean_outage": 0.048999999999999995,
+      "action_distribution": {
+        "0": 4375,
+        "4": 2544,
+        "1": 1972,
+        "3": 102,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8593333333333332,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8593333333333332,
+        "guardian_fallback_rate": 0.14066666666666666,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.14066666666666666,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.3900711339616941,
+        "mean_selected_hard_risk": 0.3197122199827184,
+        "mean_epistemic_uncertainty": 1.0938949690858526
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch2.pt",
+      "mean_return": 184.68105874052083,
+      "mean_qos": 0.759888888888889,
+      "mean_hard": 0.15044444444444444,
+      "mean_outage": 0.04433333333333333,
+      "action_distribution": {
+        "0": 4449,
+        "1": 2313,
+        "4": 2138,
+        "3": 93,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8803333333333333,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8803333333333333,
+        "guardian_fallback_rate": 0.11966666666666667,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.11966666666666667,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.33064700851837797,
+        "mean_selected_hard_risk": 0.28787150294954583,
+        "mean_epistemic_uncertainty": 1.0228030618627866
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch3.pt",
+      "mean_return": 183.74634279108813,
+      "mean_qos": 0.7602222222222222,
+      "mean_hard": 0.15699999999999997,
+      "mean_outage": 0.03811111111111111,
+      "action_distribution": {
+        "0": 4244,
+        "4": 2294,
+        "1": 2290,
+        "3": 165,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8760000000000001,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8760000000000001,
+        "guardian_fallback_rate": 0.12399999999999997,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.12399999999999997,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.3584437304226061,
+        "mean_selected_hard_risk": 0.29481694649987744,
+        "mean_epistemic_uncertainty": 1.031997083634138
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch4.pt",
+      "mean_return": 198.3037843508146,
+      "mean_qos": 0.7792222222222223,
+      "mean_hard": 0.1312222222222222,
+      "mean_outage": 0.03899999999999999,
+      "action_distribution": {
+        "0": 4482,
+        "1": 2381,
+        "4": 1986,
+        "3": 144,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8895555555555555,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8895555555555555,
+        "guardian_fallback_rate": 0.11044444444444446,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.11044444444444446,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.28805644189524987,
+        "mean_selected_hard_risk": 0.27607184455792116,
+        "mean_epistemic_uncertainty": 0.9790366470085251
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch5.pt",
+      "mean_return": 199.46207649484222,
+      "mean_qos": 0.7843333333333333,
+      "mean_hard": 0.13855555555555554,
+      "mean_outage": 0.035666666666666666,
+      "action_distribution": {
+        "0": 3953,
+        "1": 2524,
+        "4": 2251,
+        "3": 265,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8785555555555555,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8785555555555555,
+        "guardian_fallback_rate": 0.12144444444444442,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.12144444444444442,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.34855933532367145,
+        "mean_selected_hard_risk": 0.2890064993525544,
+        "mean_epistemic_uncertainty": 1.0034679549336434
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch6.pt",
+      "mean_return": 201.711972486913,
+      "mean_qos": 0.7873333333333334,
+      "mean_hard": 0.13666666666666666,
+      "mean_outage": 0.03677777777777777,
+      "action_distribution": {
+        "0": 3625,
+        "1": 2550,
+        "4": 2304,
+        "3": 514,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8670000000000002,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8670000000000002,
+        "guardian_fallback_rate": 0.13299999999999998,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.13299999999999998,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.3572751948113243,
+        "mean_selected_hard_risk": 0.29736010950741665,
+        "mean_epistemic_uncertainty": 1.009989387638039
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch7.pt",
+      "mean_return": 207.15668883493413,
+      "mean_qos": 0.7944444444444445,
+      "mean_hard": 0.1287777777777778,
+      "mean_outage": 0.035666666666666666,
+      "action_distribution": {
+        "0": 3494,
+        "1": 3045,
+        "4": 1972,
+        "3": 482,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8751111111111112,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8751111111111112,
+        "guardian_fallback_rate": 0.12488888888888887,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.12488888888888887,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.338628452350282,
+        "mean_selected_hard_risk": 0.2881726928812762,
+        "mean_epistemic_uncertainty": 0.9990676475432185
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch8.pt",
+      "mean_return": 206.2722292592397,
+      "mean_qos": 0.7945555555555556,
+      "mean_hard": 0.13366666666666666,
+      "mean_outage": 0.030666666666666665,
+      "action_distribution": {
+        "0": 3425,
+        "1": 3002,
+        "4": 1893,
+        "3": 673,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8602222222222222,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8602222222222222,
+        "guardian_fallback_rate": 0.13977777777777778,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.13977777777777778,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.3611807229001489,
+        "mean_selected_hard_risk": 0.29982031934418607,
+        "mean_epistemic_uncertainty": 1.0164899048904577
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch9.pt",
+      "mean_return": 210.30678543610043,
+      "mean_qos": 0.7997777777777777,
+      "mean_hard": 0.12755555555555556,
+      "mean_outage": 0.030777777777777775,
+      "action_distribution": {
+        "0": 3109,
+        "1": 3362,
+        "4": 1796,
+        "3": 726,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8624444444444446,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8624444444444446,
+        "guardian_fallback_rate": 0.13755555555555557,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.13755555555555557,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.3955056527757811,
+        "mean_selected_hard_risk": 0.30870711759477854,
+        "mean_epistemic_uncertainty": 1.033693182571067
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch10.pt",
+      "mean_return": 207.95074985028526,
+      "mean_qos": 0.7957777777777778,
+      "mean_hard": 0.1293333333333333,
+      "mean_outage": 0.03011111111111111,
+      "action_distribution": {
+        "0": 2998,
+        "1": 3563,
+        "4": 1675,
+        "3": 757,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8525555555555556,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8525555555555556,
+        "guardian_fallback_rate": 0.14744444444444443,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.14744444444444443,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.42035734706082273,
+        "mean_selected_hard_risk": 0.3182703394126147,
+        "mean_epistemic_uncertainty": 1.0511268147495056
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch11.pt",
+      "mean_return": 201.71894836650736,
+      "mean_qos": 0.7859999999999999,
+      "mean_hard": 0.13677777777777775,
+      "mean_outage": 0.030333333333333334,
+      "action_distribution": {
+        "0": 2749,
+        "1": 3743,
+        "4": 1916,
+        "3": 585,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8453333333333333,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8453333333333333,
+        "guardian_fallback_rate": 0.15466666666666667,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.15466666666666667,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.43675998826366336,
+        "mean_selected_hard_risk": 0.33530204872228203,
+        "mean_epistemic_uncertainty": 1.0451413072314526
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch12.pt",
+      "mean_return": 210.9363298087204,
+      "mean_qos": 0.8007777777777777,
+      "mean_hard": 0.12633333333333333,
+      "mean_outage": 0.02977777777777778,
+      "action_distribution": {
+        "0": 2834,
+        "1": 3658,
+        "4": 1662,
+        "3": 839,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8508888888888888,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8508888888888888,
+        "guardian_fallback_rate": 0.14911111111111108,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.00011111111111111112,
+        "risk_fallback_rate": 0.14899999999999997,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.4200811177479724,
+        "mean_selected_hard_risk": 0.3198992058245672,
+        "mean_epistemic_uncertainty": 1.0434027774102155
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch13.pt",
+      "mean_return": 207.15233050468865,
+      "mean_qos": 0.7938888888888889,
+      "mean_hard": 0.12888888888888886,
+      "mean_outage": 0.030333333333333334,
+      "action_distribution": {
+        "0": 2895,
+        "1": 3733,
+        "4": 1526,
+        "3": 839,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8396666666666667,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8396666666666667,
+        "guardian_fallback_rate": 0.16033333333333333,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.16033333333333333,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.45704592205418476,
+        "mean_selected_hard_risk": 0.33716471560154526,
+        "mean_epistemic_uncertainty": 1.0670805979619422
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch14.pt",
+      "mean_return": 195.35052203447128,
+      "mean_qos": 0.7752222222222221,
+      "mean_hard": 0.13788888888888887,
+      "mean_outage": 0.035333333333333335,
+      "action_distribution": {
+        "0": 2741,
+        "1": 3652,
+        "4": 1821,
+        "3": 779,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8186666666666668,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8186666666666668,
+        "guardian_fallback_rate": 0.18133333333333335,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.18133333333333335,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.4820823973818785,
+        "mean_selected_hard_risk": 0.35879288332474724,
+        "mean_epistemic_uncertainty": 1.0794043972243865
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch15.pt",
+      "mean_return": 198.1798530348165,
+      "mean_qos": 0.7802222222222223,
+      "mean_hard": 0.13655555555555557,
+      "mean_outage": 0.035444444444444445,
+      "action_distribution": {
+        "0": 2874,
+        "1": 3571,
+        "4": 1671,
+        "3": 877,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.820888888888889,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.820888888888889,
+        "guardian_fallback_rate": 0.1791111111111111,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.1791111111111111,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.5161661368384957,
+        "mean_selected_hard_risk": 0.35890607296282223,
+        "mean_epistemic_uncertainty": 1.098588674849934
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch16.pt",
+      "mean_return": 195.84700358809872,
+      "mean_qos": 0.7769999999999999,
+      "mean_hard": 0.14044444444444443,
+      "mean_outage": 0.03555555555555555,
+      "action_distribution": {
+        "0": 2858,
+        "1": 3813,
+        "4": 1455,
+        "3": 867,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8223333333333332,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8223333333333332,
+        "guardian_fallback_rate": 0.17766666666666667,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.17766666666666667,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.4887669545991553,
+        "mean_selected_hard_risk": 0.3525645711121874,
+        "mean_epistemic_uncertainty": 1.0683871372077198
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch17.pt",
+      "mean_return": 190.58818782310465,
+      "mean_qos": 0.7696666666666666,
+      "mean_hard": 0.14755555555555558,
+      "mean_outage": 0.035666666666666666,
+      "action_distribution": {
+        "0": 2774,
+        "1": 3743,
+        "4": 1306,
+        "3": 1170,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8242222222222223,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8242222222222223,
+        "guardian_fallback_rate": 0.17577777777777776,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.17577777777777776,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.47660272189436687,
+        "mean_selected_hard_risk": 0.36085896068190537,
+        "mean_epistemic_uncertainty": 1.065473125467698
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch18.pt",
+      "mean_return": 183.5368396104951,
+      "mean_qos": 0.7576666666666666,
+      "mean_hard": 0.15333333333333332,
+      "mean_outage": 0.03555555555555555,
+      "action_distribution": {
+        "0": 2650,
+        "1": 3657,
+        "4": 1740,
+        "3": 946,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8132222222222223,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8132222222222223,
+        "guardian_fallback_rate": 0.18677777777777776,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.18677777777777776,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.5203335324894224,
+        "mean_selected_hard_risk": 0.38097287793147067,
+        "mean_epistemic_uncertainty": 1.1040434050824905
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch19.pt",
+      "mean_return": 185.4313946593116,
+      "mean_qos": 0.7611111111111112,
+      "mean_hard": 0.15355555555555558,
+      "mean_outage": 0.035444444444444445,
+      "action_distribution": {
+        "0": 2720,
+        "1": 3737,
+        "4": 1615,
+        "3": 921,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.8102222222222222,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.8102222222222222,
+        "guardian_fallback_rate": 0.18977777777777777,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.18977777777777777,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.5051058369941182,
+        "mean_selected_hard_risk": 0.374451927733711,
+        "mean_epistemic_uncertainty": 1.0755726431442632
+      }
+    },
+    {
+      "checkpoint": "d2C_s0_e20/best_d2_epoch20.pt",
+      "mean_return": 194.60784756972436,
+      "mean_qos": 0.7754444444444444,
+      "mean_hard": 0.13977777777777778,
+      "mean_outage": 0.03588888888888888,
+      "action_distribution": {
+        "0": 2724,
+        "1": 3906,
+        "4": 1482,
+        "3": 881,
+        "2": 7
+      },
+      "diagnostics_mean": {
+        "model_takeover_rate": 0.819888888888889,
+        "model_proposal_rate": 1.0,
+        "learned_ownership_rate": 0.819888888888889,
+        "guardian_fallback_rate": 0.1801111111111111,
+        "visible_guard_fallback_rate": 0.0,
+        "uncertainty_fallback_rate": 0.0,
+        "risk_fallback_rate": 0.1801111111111111,
+        "margin_fallback_rate": 0.0,
+        "mean_selected_value_margin": -0.4816086313778327,
+        "mean_selected_hard_risk": 0.35343195762402474,
+        "mean_epistemic_uncertainty": 1.0744569109413358
+      }
+    }
+  ]
+}

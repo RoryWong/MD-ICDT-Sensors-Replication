@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-12-02T13:27:04.221858+00:00",
+  "rationale": "保留归档复评开始前已写入方案的全部候选权重。将一半权重赋予物理不可用时间，余下权重衡量可用但未达标、连续失服超限与费用。保留 0.40 与 0.60 的敏感性分析，并沿用候选费用饱和点。",
+  "scoring": {
+    "id": "availability_weighted_20261202",
+    "status": "locked",
+    "weights": {
+      "physical_outage": 0.5,
+      "available_hard_failure": 0.18,
+      "available_soft_failure": 0.07,
+      "excess_service_gap": 0.15,
+      "budget_adjusted_cost": 0.1
+    },
+    "cost_saturation_budget_multiple": 2.0,
+    "availability_weight_sensitivity": [
+      0.4,
+      0.6
+    ]
+  },
+  "archive_review_sha256": "2aad2134061d15cade84f0e1ad2b82087ccfe8a6b642bc13a2acb38eb98be4f0",
+  "sha256": {
+    "score_code": "00bfb341d31e67496053513b1790ed66f1d5f3318c25ad32bbbeb2b9e8e3becc",
+    "suite_protocols": "7a7f26618459aded57df784a1b2d7f17c767c44cc52e0c27b8c7b0c2e043b4fb",
+    "base_protocol": "b7bab7e956d6874f229736e125f48511e962075049dc8c9ea3573e1bac3b4ca5"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "multi_soft_value_gradient_and_legality": true,
+    "single_soft_value_gradient_and_legality": true,
+    "multi_hard_value_gradient_and_legality": true,
+    "single_longest_ignores_other_three_horizons": true,
+    "hard_target_temperature_independent": true,
+    "hard_ties_first_legal_maximum": true,
+    "default_target_preserves_soft_behavior": true
+  },
+  "scope": "loss semantics/gradients, not model performance"
+}

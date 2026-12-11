@@ -1,0 +1,20 @@
+{
+  "episodes": 120,
+  "decision_steps": 54000,
+  "chunks": [
+    "000_TOPSIS_0.json.gz",
+    "000_RG-MD-ICDT_0.json.gz",
+    "000_RG-MD-ICDT_7.json.gz",
+    "000_RG-MD-ICDT_42.json.gz",
+    "000_RG-MD-ICDT_101.json.gz",
+    "000_RG-MD-ICDT_202.json.gz"
+  ],
+  "chunk_sha256": {
+    "000_TOPSIS_0.json.gz": "1b072ac2a227952a285ca9766b8e1086c155ece198045e69b100dab2e99ce056",
+    "000_RG-MD-ICDT_0.json.gz": "92ac9f2766055f581f3425d5259d745d4d3934f76e3076bb4b35f0991e1aae32",
+    "000_RG-MD-ICDT_7.json.gz": "180e45fa6cdf16cab1acb09bfdbc63c72012aa2510a5ea37984ab5618aad4f96",
+    "000_RG-MD-ICDT_42.json.gz": "85f8584e5e72432a93535a20edc8288e2c09ca30585a5c9a6409515bc1af175e",
+    "000_RG-MD-ICDT_101.json.gz": "b4617409af73e9471017c38dd98995e09ac5adc113d000d57394171cc3a8d7f4",
+    "000_RG-MD-ICDT_202.json.gz": "43a6cb187fd489e4b35dad3df4dae1c8d9a1d47142fc2c032926b1103c3c305e"
+  }
+}

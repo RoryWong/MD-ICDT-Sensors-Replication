@@ -1,0 +1,33 @@
+{
+  "legacy_availability_transitions_per_link": {
+    "LTE": 0,
+    "SAT_LEO": 0,
+    "SAT_GEO": 0,
+    "LoRa": 0,
+    "VHF": 0
+  },
+  "short_outage_boundaries_off_decision_grid": 29573,
+  "scope": "Frozen serving trajectories; upper bound from moving each binary transition anywhere within its native anchor bracket; no policy response",
+  "outage_percentage_ambiguity_upper_bound_by_method": {
+    "TOPSIS": {
+      "episodes": 100,
+      "mean_pp": 0.0,
+      "max_pp": 0.0
+    },
+    "Vanilla-DQN": {
+      "episodes": 500,
+      "mean_pp": 0.0,
+      "max_pp": 0.0
+    },
+    "Vanilla-DT": {
+      "episodes": 500,
+      "mean_pp": 0.0,
+      "max_pp": 0.0
+    },
+    "RG-MD-ICDT": {
+      "episodes": 500,
+      "mean_pp": 0.0,
+      "max_pp": 0.0
+    }
+  }
+}

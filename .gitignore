@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.mplcache/
+/历史版本/实验运行/
+
+# Manuscripts and rendered publication assets are stored locally.
+*.doc
+*.docx
+*.docm
+*.dotx
+*.odt
+*.rtf
+*.tex
+*.pdf
+*.ppt
+*.pptx
+*.pptm
+/doc/**/11稿替换图与数据/
+/manuscript_figures/Figure_*.png

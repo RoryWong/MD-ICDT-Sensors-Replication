@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "gate_environment_ids": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+  ],
+  "metrics": {
+    "physical_outage": {
+      "comparisons": 100,
+      "mean_abs_pp": 2.1872127239627543e-05,
+      "max_abs_pp": 0.00035824223836142564
+    },
+    "qos_failure": {
+      "comparisons": 100,
+      "mean_abs_pp": 0.0002686140660909409,
+      "max_abs_pp": 0.0017033239605773866
+    },
+    "hard_violation": {
+      "comparisons": 100,
+      "mean_abs_pp": 4.779297298900549e-05,
+      "max_abs_pp": 0.000571967879036745
+    }
+  }
+}

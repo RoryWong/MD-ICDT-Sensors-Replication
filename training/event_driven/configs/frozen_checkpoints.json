@@ -1,0 +1,22 @@
+{
+  "RG-MD-ICDT/0": {
+    "path": "formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s0_e20\\best_d2_selected.pt",
+    "sha256": "6b0d2e3891d5faadb75c371252f6b5e28d86102eb7df9bd321563fc300a8800c"
+  },
+  "RG-MD-ICDT/7": {
+    "path": "formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s7_e20\\best_d2_selected.pt",
+    "sha256": "358de12afe0da0e2275d4bbe2d51d9db1723e987a4d27f0c2ef8687ab2c7b7f1"
+  },
+  "RG-MD-ICDT/42": {
+    "path": "formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s42_e20\\best_d2_selected.pt",
+    "sha256": "006c7efa4acc51c1044d1115567f913769aedd67c494f4a9ffb04ddfe35f7a30"
+  },
+  "RG-MD-ICDT/101": {
+    "path": "formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s101_e20\\best_d2_selected.pt",
+    "sha256": "878f8a886b0763764001ebf663e2c6138ac5b8055a00a960ca9d68e11082e81c"
+  },
+  "RG-MD-ICDT/202": {
+    "path": "formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s202_e20\\best_d2_selected.pt",
+    "sha256": "185097bd6cda1a6b95b27f09e4933a98bf2a37524d06ed9eab4bcec219aadaaa"
+  }
+}

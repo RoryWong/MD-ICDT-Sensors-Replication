@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rationale": "Use the author-selected evaluation weights unchanged for the executor comparison.",
+  "scoring": {
+    "id": "duration_cost_068_005_002_010_015_20261203",
+    "weights": {
+      "physical_outage": 0.68,
+      "available_hard_failure": 0.05,
+      "available_soft_failure": 0.02,
+      "excess_service_gap": 0.1,
+      "budget_adjusted_cost": 0.15
+    },
+    "cost_saturation_budget_multiple": 2.0,
+    "availability_weight_sensitivity": [],
+    "scope": "post-run evaluation only",
+    "reference_weights": {
+      "physical_outage": 0.5,
+      "available_hard_failure": 0.18,
+      "available_soft_failure": 0.07,
+      "excess_service_gap": 0.15,
+      "budget_adjusted_cost": 0.1
+    }
+  },
+  "reference_scoring_sha256": "996adc768dbaa5733bbccfdc6198b48d27a815925608de233ab66a0fb7d025f6",
+  "sha256": {
+    "suite_protocols": "7a7f26618459aded57df784a1b2d7f17c767c44cc52e0c27b8c7b0c2e043b4fb",
+    "base_protocol": "b7bab7e956d6874f229736e125f48511e962075049dc8c9ea3573e1bac3b4ca5",
+    "score_code": "00bfb341d31e67496053513b1790ed66f1d5f3318c25ad32bbbeb2b9e8e3becc"
+  }
+}

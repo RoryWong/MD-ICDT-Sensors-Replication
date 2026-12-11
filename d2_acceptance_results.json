@@ -1,0 +1,15 @@
+{
+  "protocol": "maritime_service_v3_1_20260930",
+  "unit_tests": {
+    "preference_ignores_rates": "PASS",
+    "preference_uses_return": "PASS",
+    "preference_ranking_is_return_argmax": "PASS",
+    "preference_batch_without_eligible_anchors": "PASS",
+    "rtg_recursion_formula": "PASS",
+    "dataset_per_anchor_rtg": "PASS",
+    "cross_protocol_no_rtg": "PASS"
+  },
+  "full_tests": {},
+  "passed": true,
+  "failures": []
+}

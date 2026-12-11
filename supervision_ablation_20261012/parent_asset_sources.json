@@ -1,0 +1,714 @@
+{
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__f3.csv",
+    "sha256": "6aa87871ff761c6120615bfdc7804b7ed968de5a46120ce1499099c868058b58"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_f4.csv",
+    "sha256": "2f190f8788c36202c48ec39ab0b7080220344d8e00d482a880518699a932d8f5"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_d1.csv",
+    "sha256": "a7c706beba57cd36e443e252722339252b3e6d592dc34bfb666808f381b3d81b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\merged_data.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\merged_data.csv",
+    "sha256": "dc80319cc516e6d5588636c6196e997c5e1b04f0e5e32979d1f38bd925605a93"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_d0.csv",
+    "sha256": "101d74ea95c4e55508c7c31982166b92f94e5de432503d2fbf8fb7d45a3be605"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_d2.csv",
+    "sha256": "fa64eb54d3742a4652f0b401397a1dccbda06cea9d83fc325add0a3d7093dae0"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__d3.csv",
+    "sha256": "a3ba3feb5e9bb9eddeeb9cf1b39b5e8408940fb5f79f4656da118c78cc845963"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__f3.csv",
+    "sha256": "9a0d2bd9666112716a35a6df6b5e1022ea38ac58f638d6cf72bd3313431d0a72"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_safety_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_safety_f0.csv",
+    "sha256": "12b31c36a3555ee660a5f3e22bb60721a6ab06d9ca7d856a52c94ea24b8310e9"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__f4.csv",
+    "sha256": "79d91e87a8b8e1620dc1b2fbf7e2ac23e88212de7dd8301ec9b8b17c854c442a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_d0.csv",
+    "sha256": "5f774d372af3825acab85b735926e522729f092c091c20af00dce69f2678bcb3"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_f2.csv",
+    "sha256": "4d736a2776646634f306e1ca73cb627ecd9dfdec80c3ec175f6952ab309c3786"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\merged_data.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\merged_data.csv",
+    "sha256": "b027e4137f62e859f52289edee4412164fade87ec46c87f555642df4eb1577be"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_safety_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_safety_f0.csv",
+    "sha256": "ae9e9a94757fd6ac8a26395790aaedd241b32d0609bba0248bc775075eee346b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_f3.csv",
+    "sha256": "8002119b725b42047dcfdeb64218fca684f3e662720b38e7a1d2d66824b43fbd"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__f2.csv",
+    "sha256": "7b9aa5cbdaf006ebb7caf5b39231db74e51073214427ffb8a04a2a199975ea80"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_d1.csv",
+    "sha256": "2ab5e0bda1f9fc19d9b97fbf26eeba71b545874ff0d1bef644cf089d38ae6434"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_f1.csv",
+    "sha256": "22bde28210f80e9b5edd39321bca8fd39e12752d554a6d27a2602b7446e955db"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_d0.csv",
+    "sha256": "874e991a53c3aa544c0f70f951d85b05bb58b8bafb1fa3fc26d662db021f921d"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_f4.csv",
+    "sha256": "99554c19f27e8f1a77e2f8a597a90b2108354197c7a1c37d939ff2632fb449cf"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_video__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_video__f0.csv",
+    "sha256": "fdda189f9477f47db2c146ab9a01c897cbd5a0306831528c3251a0928495c70e"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_sensor_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_sensor_f0.csv",
+    "sha256": "281d7e8c0749d94c86dd459119b63c4797f4b6e686ef06af5850e09d0b31f054"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__f4.csv",
+    "sha256": "89eee112a712d7ab3632a12059e2f89e37f7d37632e30095b5ef0b8dec2d5165"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_video__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_video__d0.csv",
+    "sha256": "36aed5d35c8c00f2f38fdbd7236195505668197d6fe89418a7e849d631a11d4f"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_safety_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_safety_d0.csv",
+    "sha256": "712cd100e5fa987bc059061454441e81a438bd87c0063d01bc3abc07d8ae2fff"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_voice__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_voice__f0.csv",
+    "sha256": "6e6a6ab979df02c8ca294cdbba1a820ebc6c3818cc929f40fcf4368be3d6961a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__d0.csv",
+    "sha256": "433d3bf992d06ef7d3aa18e9549d656d06974635f4cdf1f37131aad23e2f1d2c"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_d2.csv",
+    "sha256": "4035dfae6223dfd3a1027f842781fdf7f9346e9712db395bc8c6a9a62b34f74c"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__d2.csv",
+    "sha256": "ead3ffd3bd83c6bc3757f7ed17b2d157db697f93ba2121f98e9bbfb3832e43be"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_d2.csv",
+    "sha256": "a7d38153d94599faad6b72bb1baba646d48a3ec028af259d7c7d8dc8e2f4c017"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_file_t_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_file_t_d0.csv",
+    "sha256": "c665b3c9ce4cb69c9b413b07f76309163bd5125bd331ba0544120032790d52df"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_voice__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_voice__d0.csv",
+    "sha256": "fb01475b1efc708c98077c2efeda3da8ebbe6653f1d56e60a388deb123c934b4"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\merged_data.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\merged_data.csv",
+    "sha256": "029ec2235550d8473831e7719c0329ad37beef70e3938916d0691c6477a58cd1"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_voice__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_voice__f0.csv",
+    "sha256": "bba6818deb8a14a1d55191104b4ca89f09bac747eb1b7ad94fbce12de925641a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_safety_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_safety_d0.csv",
+    "sha256": "444c1a80dbcefbf3562fb9450900519099f243760cb8a7f6d0b7b6fbe23d4c3a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_f3.csv",
+    "sha256": "bb08053318b1ffa5eb6678968953c59274d7b88a2512a002fb18f4ce4b02c7d1"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_d4.csv",
+    "sha256": "b0abf0ef406c722619546b29c73786c85edbfd956bdb7fc8226ff1a45956466f"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_d2.csv",
+    "sha256": "19d61b39349a097623003e2749ddf012d7f33b18e9e415284ca90dfdbcfa46ec"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_voice__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_voice__f0.csv",
+    "sha256": "120373e7ae1a111848707ee02a300e4b0221c1f4f4ec368ce0aa7a7b31022886"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_f3.csv",
+    "sha256": "3913f766deede9d1590de396d36478b430bf232054158b03753898ece7eb5f68"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_d2.csv",
+    "sha256": "7b8de93e7db8b6c867bf5d60ed323d4f268a99beb35429e79a69fedb18e325b4"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_d3.csv",
+    "sha256": "d82b5e1e2ced02f4533954ca01071fcf0c95ed15680986516994029ce053e9ff"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_f1.csv",
+    "sha256": "60e76c8dd255a8200f8df1e20e7cc7f82aa81e2f69e81254ef49e5b362f3ddbd"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_f2.csv",
+    "sha256": "d17f2f16bbe017f79063f9d5dcf54b86e60dcad4cbe87c1fd1e24d72d554a806"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_sensor_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_sensor_f0.csv",
+    "sha256": "d50ce8a70f687dfb008b6b05b801aea12cb8c153302a513bbebfab22b9bf1256"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_f2.csv",
+    "sha256": "4573ee1f7df45f93f950d3359dd8821b91baf5ac899f984733d956df10f07969"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_sensor_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_sensor_f0.csv",
+    "sha256": "23647110960b82aa37536b3e08a3d06f7f091c84497b1593c708e93e23c3724f"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_f0.csv",
+    "sha256": "39d9a8ac6c573d09cdd460cf629423d4d7555f4f94a55872f9f658f724f331a4"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__d0.csv",
+    "sha256": "804be2a9f0d4d1f72bd507be05b0797d76459d525b16dd8e3da46ed3caa4cebc"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_f0.csv",
+    "sha256": "b0bc5f9b885542f495406889a5f7b3ad3ba48566aa028206a06525bbd507a811"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_d3.csv",
+    "sha256": "4b82b79ca4d7dd602292ae932b182d8b2910a090ae3e46177e10dd1d88b3d21c"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_d2.csv",
+    "sha256": "14f02c48b3d04c4dcf52448b1e0f11203ae5576c4c3d38b159c3d82612a8dad8"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__f3.csv",
+    "sha256": "4b91815bbd1d73bfc7c65435da34f39f8d3504fbca2765a3863fe95eff7199de"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__d4.csv",
+    "sha256": "4caad8eb4ba276eb017ca4697865486068523b221991786f91e6065a8fa9e0f1"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_sensor_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_sensor_d0.csv",
+    "sha256": "36a81ecccb013b5ac574027bf265ece72d469e2da69c690b6bfa04222b563dbb"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_f3.csv",
+    "sha256": "05b331be77f9facbfd946502ac04e31747fd314f1be7e15f0aaf8484223e7b42"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_d4.csv",
+    "sha256": "350c8be71bbd845f5fcc1bb6060389a68aca5e10a54961af25b84102103ce784"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_f1.csv",
+    "sha256": "5c4eddd126710a6df42b679dc8b26edfa8798fa16cc330736b4677d77187ca2b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_safety_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_safety_d0.csv",
+    "sha256": "b751b21cc681748b5a5d5c9331a1a060b5a463a49dcf6241754843858e9747a6"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_d1.csv",
+    "sha256": "8a2ba8b3b65e5655f844847fa959ba58458b489eafe55a69c67d227237167a55"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_d0.csv",
+    "sha256": "2b5baf8af7997b5274c8fc899ce9b238923bd02d454710cfc5e95aa5e150ab3f"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_f4.csv",
+    "sha256": "0698ac71e97e3481d9d856043f16dbfc9ebaa5d13eed8c84ac27d82d12034ea3"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_video__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_video__d0.csv",
+    "sha256": "05042dc183d860d1161c0644c435dff8073f1cc030ccbfaa87bf7afb3b85cfa1"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__f2.csv",
+    "sha256": "20e10f3e264ce4f9f7b4a313f63077cac62c46124edfa8c0b94ae394b77a7c37"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_sensor_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_sensor_d0.csv",
+    "sha256": "8d52e2cf3036f2f2277256769bbaf99fb0eca72429e75253649b7862f6558abd"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_file_t_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_file_t_f0.csv",
+    "sha256": "a6b78ef5021f093a4754e664ce948d8b4bbdb9fd86d5d3d2d650c17eca4baeed"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_f2.csv",
+    "sha256": "0a8b9d25e8fc194df0369dd938124e40d3b094a47b0d1ce98738df3767fde922"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__d0.csv",
+    "sha256": "3685bec2460afb4dc3d20e32bec29a52be583699c0cfad83d263eb1c58f41779"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_voice__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_voice__d0.csv",
+    "sha256": "331d6d422af4808d55fdeed2c20e0fe2c65b1702172b6cea18af1288b938ab1a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__d3.csv",
+    "sha256": "089c0c41f169f1e1fa8ad8cba751ed132d3e794568a3c465429e9152ef453e0a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_f1.csv",
+    "sha256": "dfc43f50dff3ea1a945284dcebfd045cb0afb9637258a70a95b2ce4a53cb1144"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__f4.csv",
+    "sha256": "1e3bcb815bc26cc33f28dc71426f970fd927be1ec2c3935009d7b2f033d5cf28"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_video__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_video__d0.csv",
+    "sha256": "6f1557a78e2ede7b5a42a5a2779be3d6c12f9ae6ca0e3f383669a2754797abbe"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__d1.csv",
+    "sha256": "03a6dfd89624e7168d74059936373e0b7601b204fffa104f64c1c8d4dc30fa93"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__f1.csv",
+    "sha256": "223be4f950c868b62cabd3364a522a4ec4ab6ae4949415212280720a50fcf8a7"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_safety_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_safety_f0.csv",
+    "sha256": "d93227cbeaf63acbc175ca78d126e770a8e11a937b3b55ee7b93eecbb124183b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__f0.csv",
+    "sha256": "35bd86d0877b624db922a37240829a8974c9e065a254ca9215658b59d47afe8c"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__f2.csv",
+    "sha256": "5362d2770cbbd6aceac5b3465ecad47f0d1be0458c04b46103ccf42a5968eb62"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_f1.csv",
+    "sha256": "3b7531c2dbfdf89b902570893b0f26b970ef5ff3e6822687597de79a0e7e58ef"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__d0.csv",
+    "sha256": "a1e3e8b0fa44d525098f0a348be3a90101c0642e0ebde6db96d90fb9dad21d7f"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__f2.csv",
+    "sha256": "31c088bcb9712d81dce9f74f8749c08d7562a83b3b01713e1775f0e8340bde5b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_d4.csv",
+    "sha256": "4132f10afe68f7590e867fad35df81c78d454aa47ee1389852c5fe43e165c879"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_sensor_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_sensor_d0.csv",
+    "sha256": "da7f36bc4f1cfa89d93bc92fd0b7d81f9ec4b7b2e3c4ae678b1fbe83b2bfc3a9"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_d0.csv",
+    "sha256": "7f6722ac2acb497b11a56cab889c0bc313c9def3cab1332027a2e2623e6d05cb"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_d1.csv",
+    "sha256": "3a821496077f4853964df84a5d1224d2466b0647e67a37c609de08a302361b03"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_safety_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_safety_d0.csv",
+    "sha256": "32c7e6bfada3fb3ac79b9cc60829efea45d2deff193f1e48ffbdbcd2bf4b302a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__f4.csv",
+    "sha256": "61f360d72ad19322b03a77b8f14487b8f890aedf952c6ac8fadf065367765dc5"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_d3.csv",
+    "sha256": "e8b173351eeabd418db6ab5a15ec091d063a56d6e61d9b93d7515ead34f4dde3"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_file_t_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_file_t_f0.csv",
+    "sha256": "e408ca744e8ba203bb5d87747078b0309b271738d80f992f443ffe07092c70c7"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_d3.csv",
+    "sha256": "cfdaea269fc69b4d81ef3d119c57b7ca45d3f4c9cbb0012502dc24bf1e9c6e9a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__d4.csv",
+    "sha256": "b31bf170e69fb55a8c66dc5992b60c49c4dcf1bc4217fe997a97e44173136273"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_d4.csv",
+    "sha256": "0171843984029a58fda53e7aa5f0bfa433aacbb544b2c7d2ec55cb0eb2ebfbed"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_f1.csv",
+    "sha256": "dbd70045533337534de14e37ff72c4aaf88e7f4b7e2bf407da98bf6c5bcbdc3e"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\manifest.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\manifest.json",
+    "sha256": "3654a011ee9d98581100b51a3649ab8f7b8dc229a7d787fd1084e4d93a6cc256"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__f1.csv",
+    "sha256": "8fdfd2720115299084afbc6d2913c24fbe0eca6935453a50df9b3d785be4e8f3"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__d1.csv",
+    "sha256": "3c297178fcb753b8b5561e591763edc03f5408b933fe6d8c9bfcfcc07cde7a22"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__d3.csv",
+    "sha256": "7d057bd44a21dbea0e5eafea4aa7793e0facfcdafdeefd345476b514c16eb809"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_voice__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_voice__d0.csv",
+    "sha256": "a1c004cca86e4765eb8c5c49daf36265175cac49108a2d30e9d30d3eddf25516"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_file_t_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_file_t_d0.csv",
+    "sha256": "5f3d2b97fa55984576f4546c8eefe3515f22f0bd954b820c90f4c667421c219b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_f3.csv",
+    "sha256": "5df56dc1b24eafb60a178c76828ff1aa2dc5365cf87469337a72e96ca2967263"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\manifest.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\manifest.json",
+    "sha256": "5909f638ad6ced6946fdf8dab20a794cb8d40e63e3924481a3fb4e2a4166d910"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_d1.csv",
+    "sha256": "dd2f7453b0e471260e898b7cd542536a9050c0a9e4d1ba8a81386ab9b70891fa"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_d3.csv",
+    "sha256": "d5680efe9be0335559ce525b67b87d6f7cc1c30616eac29e89b1e5b3da8b8f1e"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__f0.csv",
+    "sha256": "8719a2effda2d46887f54b56edc17400ff197d58eed865b50b297f2ff8c8e51c"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_safety_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_safety_f0.csv",
+    "sha256": "d758d470f1342cbce77d9c20736f0e915f82d60c42276671a966826b96751333"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_voice__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_voice__d0.csv",
+    "sha256": "89518dff4a1add8208a8f8bf1b744654cbbe70b7c23790bdbcb7515329e4d50d"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_video__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_video__f0.csv",
+    "sha256": "1d0b4755e4bd00e43fdcf9ada25431729784ba2bea4c6cb54e9b3f5851d4bc8b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_f0.csv",
+    "sha256": "a30f04593fda51af43afa3b46a3107fe6a67608de6931db1d6fca7c4b598a712"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_d0.csv",
+    "sha256": "462b9360d3f083ca6d2b2c29727c0af84b95ebd44b3fa84cb953335d1a90a0e2"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_video__d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_video__d0.csv",
+    "sha256": "1755152e2e33e1bd657560629f5f68b8ae11738e023f0629c00abf9f686f0e14"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__d2.csv",
+    "sha256": "59b950d58bcc9c880e42dc2343e28fcea86b080ed117256e7c36b5dafb4d6b8f"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_f0.csv",
+    "sha256": "c8ca8a04db9971831bb8e798d41e24bd906393f13e80a418981b51ee3e9d1390"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_f4.csv",
+    "sha256": "d77042508364f7e0bb535d2e528301b227366dffc2cade60cf892a5c0cf4aebd"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_heav_video__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_heav_video__f0.csv",
+    "sha256": "0b08ad66d72e282a1c77b07a1bdb604718ffe0f1ea3cbeb80d67288dfecdd305"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_d1.csv",
+    "sha256": "3d1ffd246f84c60726ff89e9399730ac1afe95d0ac512f1c5889a63a48464261"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_sensor_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_sensor_f0.csv",
+    "sha256": "b940ec0b9955f5ada0a1a773e07f5dfc5aa5adf38814c03a0825236abfaa2542"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__d2.csv",
+    "sha256": "ce70f28ccb1aae1572435c648dfc65de2fc3128a6714c03f20cb94c3ab154a71"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__f3.csv",
+    "sha256": "1f77940fca07a78bb85c853d0d6dfc1f9178e0f403b75a115bc396d1986642df"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_video__f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_video__f1.csv",
+    "sha256": "13e8cc72c2106f45df2e4a1251946bfb192104c46606e03b7dd9e05a5ac056a9"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_safety_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_safety_f0.csv",
+    "sha256": "209a9f825581b7ae8fcfaabacf6426c88f1a9a82cba5d8b8a7500151e1c4460e"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__d1.csv",
+    "sha256": "caa1d67b6681d0c03564a61f3c12129ad4657e9a4b78c2301082acf47256af77"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__d3.csv",
+    "sha256": "f77f9c54852ee01f066d800e654a51b617688fc54a2b5b2bc863b6c3a4118485"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_d4.csv",
+    "sha256": "07d2f671a7d3f2670e318f5e9e1dd4b3c8e2497616410ffc6d686bfc2c16ad52"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__f1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__f1.csv",
+    "sha256": "61bbceb1bf2882f2c1007cfc5c5218afdaf349ad4e8ffff25fbf4fedcc67d642"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\val\\episode_va_open_file_t_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\val\\episode_va_open_file_t_f0.csv",
+    "sha256": "f27ad9d475c37535a06bc0af9392dd58b13b404b0d7ff977d551bdb26f94ee51"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__d4.csv",
+    "sha256": "0e6d55cfb7cc64ff22561af1cee13838b18073a7abff67106659691af7085798"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_file_t_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_file_t_d0.csv",
+    "sha256": "d4d41ad80324a842fa1901a3c77fc7b519b91e5e585cccf1d1a24e0a8671d938"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_voice__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_voice__f0.csv",
+    "sha256": "f99054f8c5cd8596ad2f72213b631428fc77405b1754a96bf0d9153a31f7ea49"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__d2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__d2.csv",
+    "sha256": "446cf52fa8655600bed4202e3004c5e144109aea8b715809d26bce1a3184cd4b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\manifest.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\manifest.json",
+    "sha256": "b6cda559236c1fa4ebece9b4f10ae76e07da00affd886f0a5f39df32fac1b400"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__f0.csv",
+    "sha256": "49997b3f393ab25222af835e6bf3e3bf4df2af33f3bc84b63ecc0a484c40d443"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_file_t_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_file_t_f0.csv",
+    "sha256": "7d0c1839957399491cc999e9adb5d783b1feb2ef0a9b298c07ba8cffff092f7a"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_voice__d1.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_voice__d1.csv",
+    "sha256": "88610fbed1f474e4460b52de60696731a3c906d6327101f9899d56414cafab87"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_sensor_f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_sensor_f4.csv",
+    "sha256": "41df6d917fa86946c26f84ea1ba2136532c9db87219e1391d18ccba36a668b80"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_heav_file_t_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_heav_file_t_d0.csv",
+    "sha256": "1db4f7a4f885771ab987b584bb7eddde67091f6b8d661b092dbbe31db0a4fb63"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_video__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_video__f0.csv",
+    "sha256": "9b47f83129f4fce13d7a393e852c6ab107182f794cc1dcbf02a4ab8726ff9000"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_f0.csv",
+    "sha256": "35e2332fb875cf201613a1b870915bdc74ae4a246e519c763cb7df9227610e18"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_sensor_f4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_sensor_f4.csv",
+    "sha256": "6e58fdd9e7588061a237a3cd9de04e38189f6b3e583e31628866ff0a618d2146"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_video__d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_video__d4.csv",
+    "sha256": "572b976476595a5956db6e85328fabbb2a03e3c400c992328bd1f0141ddba425"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_file_t_f3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_file_t_f3.csv",
+    "sha256": "40d22c17cbd03d0466a2f20524ea9feda522939da1700e196ee41a58ae396d1b"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_voice__f0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_voice__f0.csv",
+    "sha256": "fecc059a8b854e3099c87f938368500a77fcb28d41c97a740c8b822c663bb278"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\dev\\episode_de_open_sensor_d0.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\dev\\episode_de_open_sensor_d0.csv",
+    "sha256": "1aa541d9c02db30df631bee7888d30f3fa96353adfc400bae0eaaf60f1079dd7"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_d4.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_d4.csv",
+    "sha256": "d39a2acf5da14b585c5c946597270af2d5e3c616df768e3a3a43d1fd3908248e"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_d3.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_d3.csv",
+    "sha256": "20b09626c360b8a8307e9252ede08c7c0636a87c9ce8f3b18fd90e756a2eb901"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_heav_safety_f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_heav_safety_f2.csv",
+    "sha256": "c4154355bf5ad1ddda399e120a1c3c91176b2f7542fa5c289f09ce1f3d4b5fdf"
+  },
+  "sealed_system\\runs\\imported_reference\\common\\data\\train\\episode_tr_open_file_t_f2.csv": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\data\\train\\episode_tr_open_file_t_f2.csv",
+    "sha256": "5fd8535a8c505f1ea7992bab0550a02a70246ea20e682b71122519b1dcc3c831"
+  },
+  "sealed_system\\runs\\imported_reference\\bootstrap_train.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\bootstrap_train.npz",
+    "sha256": "6c9922238127222403229d7760dee558ef40d94805774be592f5d86ace692cd9"
+  },
+  "sealed_system\\runs\\imported_reference\\bootstrap_val.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\bootstrap_val.npz",
+    "sha256": "42f1ccfa5c8e8be10974699b289437383902a1cfdfd3d14598b944ce3c439ae3"
+  },
+  "sealed_system\\runs\\imported_reference\\actor_s0\\best_actor.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\actor_s0\\best_actor.pt",
+    "sha256": "14f76c75923f46a479f72d9a0a7a5c1cec4ff4af5e87c54a2682319084742b63"
+  },
+  "sealed_system\\runs\\imported_reference\\actor_s7\\best_actor.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\actor_s7\\best_actor.pt",
+    "sha256": "f746bf7b7e70c148ccb97421a8c9915513b6d0913c2473c76968c1a292eca4ff"
+  },
+  "sealed_system\\runs\\imported_reference\\actor_s42\\best_actor.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\actor_s42\\best_actor.pt",
+    "sha256": "9facf1f723e38a140a1108ab65ef500743f5e4ba582d776325697580e95758cd"
+  },
+  "sealed_system\\runs\\imported_reference\\d2_train_s0.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2_train_s0.npz",
+    "sha256": "ca71ac2395f0e9c39a2fa4d3baefc6041cf3480279bab6da6a929d27e81b6a53"
+  },
+  "sealed_system\\runs\\imported_reference\\d2_val_s0.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2_val_s0.npz",
+    "sha256": "4663aea22fa2d49fbaf01a860beeb15f4983457938a866c62be29f381b9b0748"
+  },
+  "sealed_system\\runs\\imported_reference\\d2_train_s7.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2_train_s7.npz",
+    "sha256": "e020861298ef6b76a64b129a9910a164c88cafec3e11391cef8055ac159b3339"
+  },
+  "sealed_system\\runs\\imported_reference\\d2_val_s7.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2_val_s7.npz",
+    "sha256": "4abca0948046f76155f496b8cb628a3fbde865e962780b721423eab9d423b906"
+  },
+  "sealed_system\\runs\\imported_reference\\d2_train_s42.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2_train_s42.npz",
+    "sha256": "57761ca59d3f900db9c5790f64bb7478d6f8a3bcdc021453c808ec06824b184b"
+  },
+  "sealed_system\\runs\\imported_reference\\d2_val_s42.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2_val_s42.npz",
+    "sha256": "8935bf2e4b063bcc7e710c94d0acf920d123065bbdff322d854b44bd9acb4ab1"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s0_e20\\d2_history.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s0_e20\\d2_history.json",
+    "sha256": "9826e2f2fc6d2a38b81e38c2d55b51c103235967986fd8e086199a5164348ac1"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s7_e20\\d2_history.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s7_e20\\d2_history.json",
+    "sha256": "48bea571a5ddfccb560bf3ef979329a76a8091e114077a278f2c7f0496daf156"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s42_e20\\d2_history.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s42_e20\\d2_history.json",
+    "sha256": "52f59e475b171f1f0435ddf9e473b51eae6941cdbb347dac3a553d7a2dec7da8"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s0_e20\\selection_report.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s0_e20\\selection_report.json",
+    "sha256": "f4c80741f8b31004259e39d5418e00655085adffd6eecf3082e23cf7b5a02149"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s0_e20\\best_d2_selected.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s0_e20\\best_d2_selected.pt",
+    "sha256": "6b0d2e3891d5faadb75c371252f6b5e28d86102eb7df9bd321563fc300a8800c"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s7_e20\\best_d2_selected.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s7_e20\\best_d2_selected.pt",
+    "sha256": "358de12afe0da0e2275d4bbe2d51d9db1723e987a4d27f0c2ef8687ab2c7b7f1"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s7_e20\\selection_report.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s7_e20\\selection_report.json",
+    "sha256": "04bcb6f395d9e8a63df0daa72eb261d777ce9ce4c7f3737c31bfa1dada7a78bf"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s42_e20\\selection_report.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s42_e20\\selection_report.json",
+    "sha256": "6e0f79eb94d06876955cc948eec6d07910505cf3779774718d53a6b7de93a93c"
+  },
+  "sealed_system\\runs\\imported_reference\\d2C_s42_e20\\best_d2_selected.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s42_e20\\best_d2_selected.pt",
+    "sha256": "006c7efa4acc51c1044d1115567f913769aedd67c494f4a9ffb04ddfe35f7a30"
+  },
+  "sealed_system\\runs\\imported_full\\actor_s101\\best_actor.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\actor_s101\\best_actor.pt",
+    "sha256": "4d993a336c7da7d6beb163f6b39f60d683193918e3f9cfb5d3f0893dd06ea987"
+  },
+  "sealed_system\\runs\\imported_full\\d2_train_s101.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2_train_s101.npz",
+    "sha256": "21838aff60257e33ce4f8bc4be1f5a551e7ccc2494e4c215588bab69abaf539a"
+  },
+  "sealed_system\\runs\\imported_full\\d2_val_s101.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2_val_s101.npz",
+    "sha256": "1aab6fcf70057f5539377969a772f1a1990bae877e320114bffbdeae743fedcd"
+  },
+  "sealed_system\\runs\\imported_full\\d2C_s101_e20\\d2_history.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s101_e20\\d2_history.json",
+    "sha256": "8984f1335fd8ec10ff86d26ad0b501d2efa92292c92df0d984f1a57db45a2db2"
+  },
+  "sealed_system\\runs\\imported_full\\d2C_s101_e20\\selection_report.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s101_e20\\selection_report.json",
+    "sha256": "18bc0d6430cfbd86032cb3a0bf77eef209f2e042927c5bdfb5fe47ebd69e199b"
+  },
+  "sealed_system\\runs\\imported_full\\d2C_s101_e20\\best_d2_selected.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s101_e20\\best_d2_selected.pt",
+    "sha256": "878f8a886b0763764001ebf663e2c6138ac5b8055a00a960ca9d68e11082e81c"
+  },
+  "sealed_system\\runs\\imported_full\\actor_s202\\best_actor.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\actor_s202\\best_actor.pt",
+    "sha256": "cdaae1ea426997dc00525fa25cc509fd31aa83f3c4baabb849fc74c2699ffbab"
+  },
+  "sealed_system\\runs\\imported_full\\d2_train_s202.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2_train_s202.npz",
+    "sha256": "4e83926b27c7e05a3d69e6f14bae67cbd8362b0c667deb21650185eb7d853b2d"
+  },
+  "sealed_system\\runs\\imported_full\\d2_val_s202.npz": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2_val_s202.npz",
+    "sha256": "bb22da67d42ae44325cf8a6bfd3162c3e6190ff177648d1cec11b15ff8a39188"
+  },
+  "sealed_system\\runs\\imported_full\\d2C_s202_e20\\d2_history.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s202_e20\\d2_history.json",
+    "sha256": "eee314b94d3aa12504e98e5f03981575247794343ad62a24a0f51a11d6a702ad"
+  },
+  "sealed_system\\runs\\imported_full\\d2C_s202_e20\\best_d2_selected.pt": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s202_e20\\best_d2_selected.pt",
+    "sha256": "185097bd6cda1a6b95b27f09e4933a98bf2a37524d06ed9eab4bcec219aadaaa"
+  },
+  "sealed_system\\runs\\imported_full\\d2C_s202_e20\\selection_report.json": {
+    "original": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s202_e20\\selection_report.json",
+    "sha256": "a7991489594e7a68652a58b38f62abd575a8d5d62b583a1ed6e0b9e1ea8e137e"
+  }
+}

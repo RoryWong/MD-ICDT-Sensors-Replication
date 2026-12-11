@@ -1,0 +1,210 @@
+{
+  "protocol_hash": "aa6734a146541cc851c7b8cad3e83128eedb95839e42a04427ee817514253658",
+  "environment_manifest_hash": "ed0ee08c96bbf841710f9cb409450e952ccce1d332b92ece6c14c91673cd46f7",
+  "stage_amendment_hash": "58789e6f13817992b0c0116d53ed4ba49a1c621ee947e00ffd1d959ab88b34c9",
+  "stage_loader_hash": "fed3738cd445e85023cc0f5e080e580b0a0ff8302b98e7763d13e019a99bd2b6",
+  "evaluation_role": "preliminary_independent_evaluation",
+  "evaluation_code_hash": "840a22acd6776109208b954f678f24ca2530d7b380972dafaf09fbec9bdfebe8",
+  "weights": [
+    {
+      "seed": 0,
+      "arm": "Vanilla-DQN",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\seed_0\\Vanilla-DQN.pt",
+      "sha256": "f243ecac32063cd029dda64ac23ac47d8c8e1aa9f9d4bc8f6bec6435b973f988"
+    },
+    {
+      "seed": 0,
+      "arm": "Vanilla-DT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\seed_0\\Vanilla-DT_seed0.pth",
+      "sha256": "96cf8cdcdfb10c61933792aebe0da05cf37fa77e18b902157620893bd0e3e995"
+    },
+    {
+      "seed": 0,
+      "arm": "RG-MD-ICDT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s0_e20\\best_d2_selected.pt",
+      "sha256": "6b0d2e3891d5faadb75c371252f6b5e28d86102eb7df9bd321563fc300a8800c",
+      "information_condition": "full"
+    },
+    {
+      "seed": 0,
+      "arm": "RG-no-D2",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2B_s0_e20\\best_d2_selected.pt",
+      "sha256": "66c457fc5956f65ecea506fe1fde8c73be3a8c00718211a743a9bf9bdbc42264",
+      "information_condition": "full"
+    },
+    {
+      "seed": 0,
+      "arm": "RG-no-explicit-intent",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_no_intent_20261006\\d2C_s0_e20\\best_d2_selected.pt",
+      "sha256": "939dda16fe3162878cae170fb3afa9c0564352e7ea2cd563382b141f498c5bb8",
+      "information_condition": "no_intent"
+    },
+    {
+      "seed": 0,
+      "arm": "RG-gated",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s0_e20\\best_d2_selected.pt",
+      "sha256": "6b0d2e3891d5faadb75c371252f6b5e28d86102eb7df9bd321563fc300a8800c",
+      "information_condition": "full"
+    },
+    {
+      "seed": 7,
+      "arm": "Vanilla-DQN",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\seed_7\\Vanilla-DQN.pt",
+      "sha256": "d2bfa92290c31f90f1def0a622e9eef40c09fd341a452a872ad21c29042ada17"
+    },
+    {
+      "seed": 7,
+      "arm": "Vanilla-DT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\seed_7\\Vanilla-DT_seed7.pth",
+      "sha256": "93f43236880cdada4966cb7620fc4212760dc1221cf8d064d840f63edcc708a1"
+    },
+    {
+      "seed": 7,
+      "arm": "RG-MD-ICDT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s7_e20\\best_d2_selected.pt",
+      "sha256": "358de12afe0da0e2275d4bbe2d51d9db1723e987a4d27f0c2ef8687ab2c7b7f1",
+      "information_condition": "full"
+    },
+    {
+      "seed": 7,
+      "arm": "RG-no-D2",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2B_s7_e20\\best_d2_selected.pt",
+      "sha256": "6af3cf077f75d181573f856a22f1705d6507e81373b44d54c22b98288d959c44",
+      "information_condition": "full"
+    },
+    {
+      "seed": 7,
+      "arm": "RG-no-explicit-intent",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_no_intent_20261006\\d2C_s7_e20\\best_d2_selected.pt",
+      "sha256": "9c94cab29a1ab72e487a9e8626d7d54e99479906832a671b9041861397b940ce",
+      "information_condition": "no_intent"
+    },
+    {
+      "seed": 7,
+      "arm": "RG-gated",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s7_e20\\best_d2_selected.pt",
+      "sha256": "358de12afe0da0e2275d4bbe2d51d9db1723e987a4d27f0c2ef8687ab2c7b7f1",
+      "information_condition": "full"
+    },
+    {
+      "seed": 42,
+      "arm": "Vanilla-DQN",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\seed_42\\Vanilla-DQN.pt",
+      "sha256": "d715f8aa86cae9aa4900df52abbe64c62605e1c4f1fd8855afd9ea28b6247fe0"
+    },
+    {
+      "seed": 42,
+      "arm": "Vanilla-DT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\common\\seed_42\\Vanilla-DT_seed42.pth",
+      "sha256": "7353c42c263d1715022e7e2bb2ccb37bcb74e6a845cef36abbb6919ab72609c9"
+    },
+    {
+      "seed": 42,
+      "arm": "RG-MD-ICDT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s42_e20\\best_d2_selected.pt",
+      "sha256": "006c7efa4acc51c1044d1115567f913769aedd67c494f4a9ffb04ddfe35f7a30",
+      "information_condition": "full"
+    },
+    {
+      "seed": 42,
+      "arm": "RG-no-D2",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2B_s42_e20\\best_d2_selected.pt",
+      "sha256": "d5ba801aab4b2c100d11bcb3c68fcd36ce5c8a7d5acc4fee61d3cecf08cdc6b7",
+      "information_condition": "full"
+    },
+    {
+      "seed": 42,
+      "arm": "RG-no-explicit-intent",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_no_intent_20261006\\d2C_s42_e20\\best_d2_selected.pt",
+      "sha256": "65b442b997b85b7769f3f2de0cc1a888d0a507fee871b95a140d95bb63f827ea",
+      "information_condition": "no_intent"
+    },
+    {
+      "seed": 42,
+      "arm": "RG-gated",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38\\d2C_s42_e20\\best_d2_selected.pt",
+      "sha256": "006c7efa4acc51c1044d1115567f913769aedd67c494f4a9ffb04ddfe35f7a30",
+      "information_condition": "full"
+    },
+    {
+      "seed": 101,
+      "arm": "Vanilla-DQN",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\common\\seed_101\\Vanilla-DQN.pt",
+      "sha256": "725b8ad2fa38fe5fcf60e66f51822fd2d930e8a20338c169ef7b6d869d34ef45"
+    },
+    {
+      "seed": 101,
+      "arm": "Vanilla-DT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\common\\seed_101\\Vanilla-DT_seed101.pth",
+      "sha256": "1b575aa2e271b27ef9a710cbe01644887333b89f8fe062f5b1b71bb1c16ef66b"
+    },
+    {
+      "seed": 101,
+      "arm": "RG-MD-ICDT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s101_e20\\best_d2_selected.pt",
+      "sha256": "878f8a886b0763764001ebf663e2c6138ac5b8055a00a960ca9d68e11082e81c",
+      "information_condition": "full"
+    },
+    {
+      "seed": 101,
+      "arm": "RG-no-D2",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2B_s101_e20\\best_d2_selected.pt",
+      "sha256": "c98449640b32de004720cb0529e67a89f32725a9cb68db477777038bb7185b11",
+      "information_condition": "full"
+    },
+    {
+      "seed": 101,
+      "arm": "RG-no-explicit-intent",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_no_intent_20261006\\d2C_s101_e20\\best_d2_selected.pt",
+      "sha256": "c4b4f466a27a5454741afa87ce826cbc881028f7670549160eb320a087617837",
+      "information_condition": "no_intent"
+    },
+    {
+      "seed": 101,
+      "arm": "RG-gated",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s101_e20\\best_d2_selected.pt",
+      "sha256": "878f8a886b0763764001ebf663e2c6138ac5b8055a00a960ca9d68e11082e81c",
+      "information_condition": "full"
+    },
+    {
+      "seed": 202,
+      "arm": "Vanilla-DQN",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\common\\seed_202\\Vanilla-DQN.pt",
+      "sha256": "ceef56ba58b8851cec38cc0e30f386d0065870b80e68e1586adc7a710c767c28"
+    },
+    {
+      "seed": 202,
+      "arm": "Vanilla-DT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\common\\seed_202\\Vanilla-DT_seed202.pth",
+      "sha256": "97a9b247cc49794ac237a446ee991614706a1c1d5c431e62b2a1a114fb59e008"
+    },
+    {
+      "seed": 202,
+      "arm": "RG-MD-ICDT",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s202_e20\\best_d2_selected.pt",
+      "sha256": "185097bd6cda1a6b95b27f09e4933a98bf2a37524d06ed9eab4bcec219aadaaa",
+      "information_condition": "full"
+    },
+    {
+      "seed": 202,
+      "arm": "RG-no-D2",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2B_s202_e20\\best_d2_selected.pt",
+      "sha256": "16840ce0d290c3655414c19a1ecd5e5fa34690fdf48652a5317e96a1fcd6d9e1",
+      "information_condition": "full"
+    },
+    {
+      "seed": 202,
+      "arm": "RG-no-explicit-intent",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_no_intent_20261006\\d2C_s202_e20\\best_d2_selected.pt",
+      "sha256": "d29d44153e4d1d0d9707b91bc2a0debd24139a78495a38430146b31cda076b81",
+      "information_condition": "no_intent"
+    },
+    {
+      "seed": 202,
+      "arm": "RG-gated",
+      "path": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\formal_full_20261006\\d2C_s202_e20\\best_d2_selected.pt",
+      "sha256": "185097bd6cda1a6b95b27f09e4933a98bf2a37524d06ed9eab4bcec219aadaaa",
+      "information_condition": "full"
+    }
+  ]
+}

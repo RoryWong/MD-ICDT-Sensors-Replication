@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": {
+    "parent_utility_argmax_parity": true,
+    "all_targets_legal": true,
+    "left_padding_invariance": true,
+    "outcomes_not_actor_inputs": true,
+    "finite_distillation_gradient_and_update": true,
+    "illegal_exclusion_first_legal_tie": true,
+    "frozen_parent_450_step_replay": true
+  },
+  "elapsed_s": 10.719178700000157,
+  "parent_episode_synchronized_inference_s": 2.9861261999903945,
+  "device": "cuda"
+}

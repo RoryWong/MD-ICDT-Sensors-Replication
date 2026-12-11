@@ -1,0 +1,27 @@
+{
+  "manifest_version": "service_v3_7_diagnosis_20261004",
+  "date": "2026-10-04",
+  "status": "diagnosis_small_independent",
+  "protocol_id": "maritime_service_v3_1_20260930",
+  "seed_scheme": "diagnosis_namespace_97000000",
+  "businesses": ["video_streaming", "voice_call", "sensor_data", "file_transfer", "safety_message"],
+  "scenarios": ["coastal_nominal", "open_sea_variable", "heavy_weather_partial_obs"],
+  "note": "独立诊断环境（不用 train/val/dev/confirmation/locked test）。覆盖重海况(门触发) + open_sea(超支) + coastal(低成本对照)；含动态业务(高需求→低需求)与固定业务。",
+  "train": {"base_env": 97000000, "envs": []},
+  "dev": {"base_env": 97000000, "envs": []},
+  "val": {
+    "base_env": 97000000,
+    "envs": [
+      {"stable_id": "diag_hw_safety_fixed", "scenario": "heavy_weather_partial_obs", "business": "safety_message", "business_schedule": "fixed", "replica": 0, "env_seed": 97000000, "traj_seed": 98000000},
+      {"stable_id": "diag_hw_video_fixed", "scenario": "heavy_weather_partial_obs", "business": "video_streaming", "business_schedule": "fixed", "replica": 0, "env_seed": 97000001, "traj_seed": 98000001},
+      {"stable_id": "diag_hw_voice_dyn", "scenario": "heavy_weather_partial_obs", "business": "voice_call", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "voice_call"}, {"start_step": 150, "business": "sensor_data"}, {"start_step": 300, "business": "video_streaming"}], "replica": 0, "env_seed": 97000002, "traj_seed": 98000002},
+      {"stable_id": "diag_hw_file_dyn", "scenario": "heavy_weather_partial_obs", "business": "file_transfer", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "file_transfer"}, {"start_step": 150, "business": "safety_message"}, {"start_step": 300, "business": "video_streaming"}], "replica": 0, "env_seed": 97000003, "traj_seed": 98000003},
+      {"stable_id": "diag_os_sensor_fixed", "scenario": "open_sea_variable", "business": "sensor_data", "business_schedule": "fixed", "replica": 0, "env_seed": 97000004, "traj_seed": 98000004},
+      {"stable_id": "diag_os_file_fixed", "scenario": "open_sea_variable", "business": "file_transfer", "business_schedule": "fixed", "replica": 0, "env_seed": 97000005, "traj_seed": 98000005},
+      {"stable_id": "diag_os_sensor_dyn", "scenario": "open_sea_variable", "business": "sensor_data", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "sensor_data"}, {"start_step": 150, "business": "video_streaming"}, {"start_step": 300, "business": "sensor_data"}], "replica": 0, "env_seed": 97000006, "traj_seed": 98000006},
+      {"stable_id": "diag_cn_video_fixed", "scenario": "coastal_nominal", "business": "video_streaming", "business_schedule": "fixed", "replica": 0, "env_seed": 97000007, "traj_seed": 98000007},
+      {"stable_id": "diag_cn_sensor_fixed", "scenario": "coastal_nominal", "business": "sensor_data", "business_schedule": "fixed", "replica": 0, "env_seed": 97000008, "traj_seed": 98000008},
+      {"stable_id": "diag_cn_file_fixed", "scenario": "coastal_nominal", "business": "file_transfer", "business_schedule": "fixed", "replica": 0, "env_seed": 97000009, "traj_seed": 98000009}
+    ]
+  }
+}

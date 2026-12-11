@@ -1,0 +1,3496 @@
+{
+  "schema_version": "closed_loop_service_v3_20260930",
+  "state_dim": 59,
+  "intent_dim": 11,
+  "intent_fields": [
+    "min_throughput",
+    "max_latency",
+    "max_packet_loss",
+    "min_reliability",
+    "weight_cost",
+    "weight_handover",
+    "weight_throughput",
+    "weight_latency",
+    "weight_packet_loss",
+    "budget_rate",
+    "max_gap_s"
+  ],
+  "intent_scales": {
+    "min_throughput_mbps": 10.0,
+    "max_latency_ms": 10000.0,
+    "max_packet_loss": 0.5,
+    "handover_cost": 0.2,
+    "budget_rate": 2.0,
+    "max_gap_s": 120.0
+  },
+  "n_episodes": 100,
+  "base_env": 96000000,
+  "manifest_driven": true,
+  "business_schedule": "mixed",
+  "behavior_mix_weights": {
+    "qos_greedy": 0.5,
+    "random": 0.25,
+    "snr_greedy": 0.25
+  },
+  "merged_file": "merged_data.csv",
+  "merged_sha256": "029ec2235550d8473831e7719c0329ad37beef70e3938916d0691c6477a58cd1",
+  "episodes": [
+    {
+      "episode_id": 0,
+      "stable_id": "tr_open_video__f0",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000000,
+      "traj_seed": 96100000,
+      "n_steps": 450,
+      "total_reward": -103.26117675585927,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__f0.csv",
+      "sha256": "8719a2effda2d46887f54b56edc17400ff197d58eed865b50b297f2ff8c8e51c"
+    },
+    {
+      "episode_id": 1,
+      "stable_id": "tr_open_video__f1",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000001,
+      "traj_seed": 96100001,
+      "n_steps": 450,
+      "total_reward": -61.4606589137924,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__f1.csv",
+      "sha256": "13e8cc72c2106f45df2e4a1251946bfb192104c46606e03b7dd9e05a5ac056a9"
+    },
+    {
+      "episode_id": 2,
+      "stable_id": "tr_open_video__f2",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000002,
+      "traj_seed": 96100002,
+      "n_steps": 450,
+      "total_reward": -84.68681366251526,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__f2.csv",
+      "sha256": "7b9aa5cbdaf006ebb7caf5b39231db74e51073214427ffb8a04a2a199975ea80"
+    },
+    {
+      "episode_id": 3,
+      "stable_id": "tr_open_video__f3",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000003,
+      "traj_seed": 96100003,
+      "n_steps": 450,
+      "total_reward": -96.03634969812686,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__f3.csv",
+      "sha256": "4b91815bbd1d73bfc7c65435da34f39f8d3504fbca2765a3863fe95eff7199de"
+    },
+    {
+      "episode_id": 4,
+      "stable_id": "tr_open_video__f4",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000004,
+      "traj_seed": 96100004,
+      "n_steps": 450,
+      "total_reward": -81.43280614631732,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__f4.csv",
+      "sha256": "79d91e87a8b8e1620dc1b2fbf7e2ac23e88212de7dd8301ec9b8b17c854c442a"
+    },
+    {
+      "episode_id": 5,
+      "stable_id": "tr_open_video__d0",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000005,
+      "traj_seed": 96100005,
+      "n_steps": 450,
+      "total_reward": -124.11744288216396,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__d0.csv",
+      "sha256": "804be2a9f0d4d1f72bd507be05b0797d76459d525b16dd8e3da46ed3caa4cebc"
+    },
+    {
+      "episode_id": 6,
+      "stable_id": "tr_open_video__d1",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000006,
+      "traj_seed": 96100006,
+      "n_steps": 450,
+      "total_reward": -135.99693038200985,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__d1.csv",
+      "sha256": "3c297178fcb753b8b5561e591763edc03f5408b933fe6d8c9bfcfcc07cde7a22"
+    },
+    {
+      "episode_id": 7,
+      "stable_id": "tr_open_video__d2",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000007,
+      "traj_seed": 96100007,
+      "n_steps": 450,
+      "total_reward": -98.26455501709614,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__d2.csv",
+      "sha256": "ce70f28ccb1aae1572435c648dfc65de2fc3128a6714c03f20cb94c3ab154a71"
+    },
+    {
+      "episode_id": 8,
+      "stable_id": "tr_open_video__d3",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000008,
+      "traj_seed": 96100008,
+      "n_steps": 450,
+      "total_reward": -128.77119400872982,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__d3.csv",
+      "sha256": "a3ba3feb5e9bb9eddeeb9cf1b39b5e8408940fb5f79f4656da118c78cc845963"
+    },
+    {
+      "episode_id": 9,
+      "stable_id": "tr_open_video__d4",
+      "business": "video_streaming",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000009,
+      "traj_seed": 96100009,
+      "n_steps": 450,
+      "total_reward": -123.94627614839754,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_open_video__d4.csv",
+      "sha256": "b31bf170e69fb55a8c66dc5992b60c49c4dcf1bc4217fe997a97e44173136273"
+    },
+    {
+      "episode_id": 10,
+      "stable_id": "tr_open_voice__f0",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000010,
+      "traj_seed": 96100010,
+      "n_steps": 450,
+      "total_reward": -101.26290482537514,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__f0.csv",
+      "sha256": "49997b3f393ab25222af835e6bf3e3bf4df2af33f3bc84b63ecc0a484c40d443"
+    },
+    {
+      "episode_id": 11,
+      "stable_id": "tr_open_voice__f1",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000011,
+      "traj_seed": 96100011,
+      "n_steps": 450,
+      "total_reward": -97.25934922600042,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__f1.csv",
+      "sha256": "223be4f950c868b62cabd3364a522a4ec4ab6ae4949415212280720a50fcf8a7"
+    },
+    {
+      "episode_id": 12,
+      "stable_id": "tr_open_voice__f2",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000012,
+      "traj_seed": 96100012,
+      "n_steps": 450,
+      "total_reward": -123.64086873076629,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__f2.csv",
+      "sha256": "20e10f3e264ce4f9f7b4a313f63077cac62c46124edfa8c0b94ae394b77a7c37"
+    },
+    {
+      "episode_id": 13,
+      "stable_id": "tr_open_voice__f3",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000013,
+      "traj_seed": 96100013,
+      "n_steps": 450,
+      "total_reward": -114.27080975848325,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__f3.csv",
+      "sha256": "6aa87871ff761c6120615bfdc7804b7ed968de5a46120ce1499099c868058b58"
+    },
+    {
+      "episode_id": 14,
+      "stable_id": "tr_open_voice__f4",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000014,
+      "traj_seed": 96100014,
+      "n_steps": 450,
+      "total_reward": -88.78789377523947,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__f4.csv",
+      "sha256": "1e3bcb815bc26cc33f28dc71426f970fd927be1ec2c3935009d7b2f033d5cf28"
+    },
+    {
+      "episode_id": 15,
+      "stable_id": "tr_open_voice__d0",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000015,
+      "traj_seed": 96100015,
+      "n_steps": 450,
+      "total_reward": -17.859352915372767,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__d0.csv",
+      "sha256": "3685bec2460afb4dc3d20e32bec29a52be583699c0cfad83d263eb1c58f41779"
+    },
+    {
+      "episode_id": 16,
+      "stable_id": "tr_open_voice__d1",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000016,
+      "traj_seed": 96100016,
+      "n_steps": 450,
+      "total_reward": -41.62065104937886,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__d1.csv",
+      "sha256": "88610fbed1f474e4460b52de60696731a3c906d6327101f9899d56414cafab87"
+    },
+    {
+      "episode_id": 17,
+      "stable_id": "tr_open_voice__d2",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000017,
+      "traj_seed": 96100017,
+      "n_steps": 450,
+      "total_reward": -31.308938543076753,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__d2.csv",
+      "sha256": "446cf52fa8655600bed4202e3004c5e144109aea8b715809d26bce1a3184cd4b"
+    },
+    {
+      "episode_id": 18,
+      "stable_id": "tr_open_voice__d3",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000018,
+      "traj_seed": 96100018,
+      "n_steps": 450,
+      "total_reward": 8.390771314103537,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__d3.csv",
+      "sha256": "7d057bd44a21dbea0e5eafea4aa7793e0facfcdafdeefd345476b514c16eb809"
+    },
+    {
+      "episode_id": 19,
+      "stable_id": "tr_open_voice__d4",
+      "business": "voice_call",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000019,
+      "traj_seed": 96100019,
+      "n_steps": 450,
+      "total_reward": 23.06447875863133,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_open_voice__d4.csv",
+      "sha256": "0e6d55cfb7cc64ff22561af1cee13838b18073a7abff67106659691af7085798"
+    },
+    {
+      "episode_id": 20,
+      "stable_id": "tr_open_sensor_f0",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000020,
+      "traj_seed": 96100020,
+      "n_steps": 450,
+      "total_reward": 82.83560037460644,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_f0.csv",
+      "sha256": "a30f04593fda51af43afa3b46a3107fe6a67608de6931db1d6fca7c4b598a712"
+    },
+    {
+      "episode_id": 21,
+      "stable_id": "tr_open_sensor_f1",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000021,
+      "traj_seed": 96100021,
+      "n_steps": 450,
+      "total_reward": 143.22080464732664,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_f1.csv",
+      "sha256": "22bde28210f80e9b5edd39321bca8fd39e12752d554a6d27a2602b7446e955db"
+    },
+    {
+      "episode_id": 22,
+      "stable_id": "tr_open_sensor_f2",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000022,
+      "traj_seed": 96100022,
+      "n_steps": 450,
+      "total_reward": 156.75934582274652,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_f2.csv",
+      "sha256": "0a8b9d25e8fc194df0369dd938124e40d3b094a47b0d1ce98738df3767fde922"
+    },
+    {
+      "episode_id": 23,
+      "stable_id": "tr_open_sensor_f3",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000023,
+      "traj_seed": 96100023,
+      "n_steps": 450,
+      "total_reward": 113.32605989954807,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_f3.csv",
+      "sha256": "3913f766deede9d1590de396d36478b430bf232054158b03753898ece7eb5f68"
+    },
+    {
+      "episode_id": 24,
+      "stable_id": "tr_open_sensor_f4",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000024,
+      "traj_seed": 96100024,
+      "n_steps": 450,
+      "total_reward": 133.137667788619,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_f4.csv",
+      "sha256": "41df6d917fa86946c26f84ea1ba2136532c9db87219e1391d18ccba36a668b80"
+    },
+    {
+      "episode_id": 25,
+      "stable_id": "tr_open_sensor_d0",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000025,
+      "traj_seed": 96100025,
+      "n_steps": 450,
+      "total_reward": 52.73213481860573,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_d0.csv",
+      "sha256": "2b5baf8af7997b5274c8fc899ce9b238923bd02d454710cfc5e95aa5e150ab3f"
+    },
+    {
+      "episode_id": 26,
+      "stable_id": "tr_open_sensor_d1",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000026,
+      "traj_seed": 96100026,
+      "n_steps": 450,
+      "total_reward": 58.79062324815978,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_d1.csv",
+      "sha256": "8a2ba8b3b65e5655f844847fa959ba58458b489eafe55a69c67d227237167a55"
+    },
+    {
+      "episode_id": 27,
+      "stable_id": "tr_open_sensor_d2",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000027,
+      "traj_seed": 96100027,
+      "n_steps": 450,
+      "total_reward": 43.908404371669775,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_d2.csv",
+      "sha256": "14f02c48b3d04c4dcf52448b1e0f11203ae5576c4c3d38b159c3d82612a8dad8"
+    },
+    {
+      "episode_id": 28,
+      "stable_id": "tr_open_sensor_d3",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000028,
+      "traj_seed": 96100028,
+      "n_steps": 450,
+      "total_reward": 34.36901428309563,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_d3.csv",
+      "sha256": "d5680efe9be0335559ce525b67b87d6f7cc1c30616eac29e89b1e5b3da8b8f1e"
+    },
+    {
+      "episode_id": 29,
+      "stable_id": "tr_open_sensor_d4",
+      "business": "sensor_data",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000029,
+      "traj_seed": 96100029,
+      "n_steps": 450,
+      "total_reward": 57.350556345709,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_open_sensor_d4.csv",
+      "sha256": "b0abf0ef406c722619546b29c73786c85edbfd956bdb7fc8226ff1a45956466f"
+    },
+    {
+      "episode_id": 30,
+      "stable_id": "tr_open_file_t_f0",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000030,
+      "traj_seed": 96100030,
+      "n_steps": 450,
+      "total_reward": -43.98861497183273,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_f0.csv",
+      "sha256": "b0bc5f9b885542f495406889a5f7b3ad3ba48566aa028206a06525bbd507a811"
+    },
+    {
+      "episode_id": 31,
+      "stable_id": "tr_open_file_t_f1",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000031,
+      "traj_seed": 96100031,
+      "n_steps": 450,
+      "total_reward": -1.9424831906907667,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_f1.csv",
+      "sha256": "dfc43f50dff3ea1a945284dcebfd045cb0afb9637258a70a95b2ce4a53cb1144"
+    },
+    {
+      "episode_id": 32,
+      "stable_id": "tr_open_file_t_f2",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000032,
+      "traj_seed": 96100032,
+      "n_steps": 450,
+      "total_reward": -37.44334254888381,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_f2.csv",
+      "sha256": "5fd8535a8c505f1ea7992bab0550a02a70246ea20e682b71122519b1dcc3c831"
+    },
+    {
+      "episode_id": 33,
+      "stable_id": "tr_open_file_t_f3",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000033,
+      "traj_seed": 96100033,
+      "n_steps": 450,
+      "total_reward": -74.40559150773682,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_f3.csv",
+      "sha256": "8002119b725b42047dcfdeb64218fca684f3e662720b38e7a1d2d66824b43fbd"
+    },
+    {
+      "episode_id": 34,
+      "stable_id": "tr_open_file_t_f4",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000034,
+      "traj_seed": 96100034,
+      "n_steps": 450,
+      "total_reward": -17.769059404819913,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_f4.csv",
+      "sha256": "d77042508364f7e0bb535d2e528301b227366dffc2cade60cf892a5c0cf4aebd"
+    },
+    {
+      "episode_id": 35,
+      "stable_id": "tr_open_file_t_d0",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000035,
+      "traj_seed": 96100035,
+      "n_steps": 450,
+      "total_reward": -100.92468142224337,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_d0.csv",
+      "sha256": "7f6722ac2acb497b11a56cab889c0bc313c9def3cab1332027a2e2623e6d05cb"
+    },
+    {
+      "episode_id": 36,
+      "stable_id": "tr_open_file_t_d1",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000036,
+      "traj_seed": 96100036,
+      "n_steps": 450,
+      "total_reward": -29.033178962585136,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_d1.csv",
+      "sha256": "3a821496077f4853964df84a5d1224d2466b0647e67a37c609de08a302361b03"
+    },
+    {
+      "episode_id": 37,
+      "stable_id": "tr_open_file_t_d2",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000037,
+      "traj_seed": 96100037,
+      "n_steps": 450,
+      "total_reward": 12.541018906095228,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_d2.csv",
+      "sha256": "4035dfae6223dfd3a1027f842781fdf7f9346e9712db395bc8c6a9a62b34f74c"
+    },
+    {
+      "episode_id": 38,
+      "stable_id": "tr_open_file_t_d3",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000038,
+      "traj_seed": 96100038,
+      "n_steps": 450,
+      "total_reward": -91.97062000622446,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_d3.csv",
+      "sha256": "20b09626c360b8a8307e9252ede08c7c0636a87c9ce8f3b18fd90e756a2eb901"
+    },
+    {
+      "episode_id": 39,
+      "stable_id": "tr_open_file_t_d4",
+      "business": "file_transfer",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000039,
+      "traj_seed": 96100039,
+      "n_steps": 450,
+      "total_reward": -37.352934234613215,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_open_file_t_d4.csv",
+      "sha256": "0171843984029a58fda53e7aa5f0bfa433aacbb544b2c7d2ec55cb0eb2ebfbed"
+    },
+    {
+      "episode_id": 40,
+      "stable_id": "tr_open_safety_f0",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000040,
+      "traj_seed": 96100040,
+      "n_steps": 450,
+      "total_reward": 60.348963460480164,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_f0.csv",
+      "sha256": "209a9f825581b7ae8fcfaabacf6426c88f1a9a82cba5d8b8a7500151e1c4460e"
+    },
+    {
+      "episode_id": 41,
+      "stable_id": "tr_open_safety_f1",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000041,
+      "traj_seed": 96100041,
+      "n_steps": 450,
+      "total_reward": 54.98518393708938,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_f1.csv",
+      "sha256": "3b7531c2dbfdf89b902570893b0f26b970ef5ff3e6822687597de79a0e7e58ef"
+    },
+    {
+      "episode_id": 42,
+      "stable_id": "tr_open_safety_f2",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000042,
+      "traj_seed": 96100042,
+      "n_steps": 450,
+      "total_reward": 23.06725864629579,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_f2.csv",
+      "sha256": "4d736a2776646634f306e1ca73cb627ecd9dfdec80c3ec175f6952ab309c3786"
+    },
+    {
+      "episode_id": 43,
+      "stable_id": "tr_open_safety_f3",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000043,
+      "traj_seed": 96100043,
+      "n_steps": 450,
+      "total_reward": 32.8298583797794,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_f3.csv",
+      "sha256": "05b331be77f9facbfd946502ac04e31747fd314f1be7e15f0aaf8484223e7b42"
+    },
+    {
+      "episode_id": 44,
+      "stable_id": "tr_open_safety_f4",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000044,
+      "traj_seed": 96100044,
+      "n_steps": 450,
+      "total_reward": 41.97043341654228,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_f4.csv",
+      "sha256": "2f190f8788c36202c48ec39ab0b7080220344d8e00d482a880518699a932d8f5"
+    },
+    {
+      "episode_id": 45,
+      "stable_id": "tr_open_safety_d0",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000045,
+      "traj_seed": 96100045,
+      "n_steps": 450,
+      "total_reward": 38.04283594867863,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_d0.csv",
+      "sha256": "101d74ea95c4e55508c7c31982166b92f94e5de432503d2fbf8fb7d45a3be605"
+    },
+    {
+      "episode_id": 46,
+      "stable_id": "tr_open_safety_d1",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000046,
+      "traj_seed": 96100046,
+      "n_steps": 450,
+      "total_reward": -31.285348151988106,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_d1.csv",
+      "sha256": "dd2f7453b0e471260e898b7cd542536a9050c0a9e4d1ba8a81386ab9b70891fa"
+    },
+    {
+      "episode_id": 47,
+      "stable_id": "tr_open_safety_d2",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000047,
+      "traj_seed": 96100047,
+      "n_steps": 450,
+      "total_reward": -30.572321796742145,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_d2.csv",
+      "sha256": "a7d38153d94599faad6b72bb1baba646d48a3ec028af259d7c7d8dc8e2f4c017"
+    },
+    {
+      "episode_id": 48,
+      "stable_id": "tr_open_safety_d3",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000048,
+      "traj_seed": 96100048,
+      "n_steps": 450,
+      "total_reward": 38.20030740313942,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_d3.csv",
+      "sha256": "e8b173351eeabd418db6ab5a15ec091d063a56d6e61d9b93d7515ead34f4dde3"
+    },
+    {
+      "episode_id": 49,
+      "stable_id": "tr_open_safety_d4",
+      "business": "safety_message",
+      "scenario": "open_sea_variable",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000049,
+      "traj_seed": 96100049,
+      "n_steps": 450,
+      "total_reward": 26.468996175192316,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_open_safety_d4.csv",
+      "sha256": "4132f10afe68f7590e867fad35df81c78d454aa47ee1389852c5fe43e165c879"
+    },
+    {
+      "episode_id": 50,
+      "stable_id": "tr_heav_video__f0",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000050,
+      "traj_seed": 96100050,
+      "n_steps": 450,
+      "total_reward": -131.72473722355792,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__f0.csv",
+      "sha256": "35bd86d0877b624db922a37240829a8974c9e065a254ca9215658b59d47afe8c"
+    },
+    {
+      "episode_id": 51,
+      "stable_id": "tr_heav_video__f1",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000051,
+      "traj_seed": 96100051,
+      "n_steps": 450,
+      "total_reward": -189.56033221449903,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__f1.csv",
+      "sha256": "61bbceb1bf2882f2c1007cfc5c5218afdaf349ad4e8ffff25fbf4fedcc67d642"
+    },
+    {
+      "episode_id": 52,
+      "stable_id": "tr_heav_video__f2",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000052,
+      "traj_seed": 96100052,
+      "n_steps": 450,
+      "total_reward": -210.74571052307124,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__f2.csv",
+      "sha256": "31c088bcb9712d81dce9f74f8749c08d7562a83b3b01713e1775f0e8340bde5b"
+    },
+    {
+      "episode_id": 53,
+      "stable_id": "tr_heav_video__f3",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000053,
+      "traj_seed": 96100053,
+      "n_steps": 450,
+      "total_reward": -147.2790495830361,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__f3.csv",
+      "sha256": "1f77940fca07a78bb85c853d0d6dfc1f9178e0f403b75a115bc396d1986642df"
+    },
+    {
+      "episode_id": 54,
+      "stable_id": "tr_heav_video__f4",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000054,
+      "traj_seed": 96100054,
+      "n_steps": 450,
+      "total_reward": -142.89011668113176,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__f4.csv",
+      "sha256": "89eee112a712d7ab3632a12059e2f89e37f7d37632e30095b5ef0b8dec2d5165"
+    },
+    {
+      "episode_id": 55,
+      "stable_id": "tr_heav_video__d0",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000055,
+      "traj_seed": 96100055,
+      "n_steps": 450,
+      "total_reward": -187.17195089519674,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__d0.csv",
+      "sha256": "a1e3e8b0fa44d525098f0a348be3a90101c0642e0ebde6db96d90fb9dad21d7f"
+    },
+    {
+      "episode_id": 56,
+      "stable_id": "tr_heav_video__d1",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000056,
+      "traj_seed": 96100056,
+      "n_steps": 450,
+      "total_reward": -201.14663345016533,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__d1.csv",
+      "sha256": "03a6dfd89624e7168d74059936373e0b7601b204fffa104f64c1c8d4dc30fa93"
+    },
+    {
+      "episode_id": 57,
+      "stable_id": "tr_heav_video__d2",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000057,
+      "traj_seed": 96100057,
+      "n_steps": 450,
+      "total_reward": -133.0252976024223,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__d2.csv",
+      "sha256": "ead3ffd3bd83c6bc3757f7ed17b2d157db697f93ba2121f98e9bbfb3832e43be"
+    },
+    {
+      "episode_id": 58,
+      "stable_id": "tr_heav_video__d3",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000058,
+      "traj_seed": 96100058,
+      "n_steps": 450,
+      "total_reward": -149.59996456226168,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__d3.csv",
+      "sha256": "089c0c41f169f1e1fa8ad8cba751ed132d3e794568a3c465429e9152ef453e0a"
+    },
+    {
+      "episode_id": 59,
+      "stable_id": "tr_heav_video__d4",
+      "business": "video_streaming",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 150,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000059,
+      "traj_seed": 96100059,
+      "n_steps": 450,
+      "total_reward": -68.06920062690327,
+      "intent": [
+        0.20000000298023224,
+        0.014999999664723873,
+        0.03999999910593033,
+        0.9800000190734863,
+        0.15000000596046448,
+        0.5,
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.2750000059604645,
+        0.01666666753590107
+      ],
+      "file": "episode_tr_heav_video__d4.csv",
+      "sha256": "572b976476595a5956db6e85328fabbb2a03e3c400c992328bd1f0141ddba425"
+    },
+    {
+      "episode_id": 60,
+      "stable_id": "tr_heav_voice__f0",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000060,
+      "traj_seed": 96100060,
+      "n_steps": 450,
+      "total_reward": -130.71097186907411,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__f0.csv",
+      "sha256": "f99054f8c5cd8596ad2f72213b631428fc77405b1754a96bf0d9153a31f7ea49"
+    },
+    {
+      "episode_id": 61,
+      "stable_id": "tr_heav_voice__f1",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000061,
+      "traj_seed": 96100061,
+      "n_steps": 450,
+      "total_reward": -239.32502863115582,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__f1.csv",
+      "sha256": "8fdfd2720115299084afbc6d2913c24fbe0eca6935453a50df9b3d785be4e8f3"
+    },
+    {
+      "episode_id": 62,
+      "stable_id": "tr_heav_voice__f2",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000062,
+      "traj_seed": 96100062,
+      "n_steps": 450,
+      "total_reward": -122.30550288441931,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__f2.csv",
+      "sha256": "5362d2770cbbd6aceac5b3465ecad47f0d1be0458c04b46103ccf42a5968eb62"
+    },
+    {
+      "episode_id": 63,
+      "stable_id": "tr_heav_voice__f3",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000063,
+      "traj_seed": 96100063,
+      "n_steps": 450,
+      "total_reward": -199.58431304006996,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__f3.csv",
+      "sha256": "9a0d2bd9666112716a35a6df6b5e1022ea38ac58f638d6cf72bd3313431d0a72"
+    },
+    {
+      "episode_id": 64,
+      "stable_id": "tr_heav_voice__f4",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000064,
+      "traj_seed": 96100064,
+      "n_steps": 450,
+      "total_reward": -127.3250025797341,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__f4.csv",
+      "sha256": "61f360d72ad19322b03a77b8f14487b8f890aedf952c6ac8fadf065367765dc5"
+    },
+    {
+      "episode_id": 65,
+      "stable_id": "tr_heav_voice__d0",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000065,
+      "traj_seed": 96100065,
+      "n_steps": 450,
+      "total_reward": -102.848345036107,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__d0.csv",
+      "sha256": "433d3bf992d06ef7d3aa18e9549d656d06974635f4cdf1f37131aad23e2f1d2c"
+    },
+    {
+      "episode_id": 66,
+      "stable_id": "tr_heav_voice__d1",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000066,
+      "traj_seed": 96100066,
+      "n_steps": 450,
+      "total_reward": -104.2828278656731,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__d1.csv",
+      "sha256": "caa1d67b6681d0c03564a61f3c12129ad4657e9a4b78c2301082acf47256af77"
+    },
+    {
+      "episode_id": 67,
+      "stable_id": "tr_heav_voice__d2",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000067,
+      "traj_seed": 96100067,
+      "n_steps": 450,
+      "total_reward": -28.214933196222294,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__d2.csv",
+      "sha256": "59b950d58bcc9c880e42dc2343e28fcea86b080ed117256e7c36b5dafb4d6b8f"
+    },
+    {
+      "episode_id": 68,
+      "stable_id": "tr_heav_voice__d3",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000068,
+      "traj_seed": 96100068,
+      "n_steps": 450,
+      "total_reward": -79.53708304067094,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__d3.csv",
+      "sha256": "f77f9c54852ee01f066d800e654a51b617688fc54a2b5b2bc863b6c3a4118485"
+    },
+    {
+      "episode_id": 69,
+      "stable_id": "tr_heav_voice__d4",
+      "business": "voice_call",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "voice_call"
+        },
+        {
+          "start_step": 150,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000069,
+      "traj_seed": 96100069,
+      "n_steps": 450,
+      "total_reward": -82.95283421808968,
+      "intent": [
+        0.006399999838322401,
+        0.019999999552965164,
+        0.05999999865889549,
+        0.9700000286102295,
+        0.2199999988079071,
+        0.5,
+        0.10000000149011612,
+        0.3499999940395355,
+        0.25,
+        0.25,
+        0.004166666883975267
+      ],
+      "file": "episode_tr_heav_voice__d4.csv",
+      "sha256": "4caad8eb4ba276eb017ca4697865486068523b221991786f91e6065a8fa9e0f1"
+    },
+    {
+      "episode_id": 70,
+      "stable_id": "tr_heav_sensor_f0",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000070,
+      "traj_seed": 96100070,
+      "n_steps": 450,
+      "total_reward": 107.42222512693213,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_f0.csv",
+      "sha256": "35e2332fb875cf201613a1b870915bdc74ae4a246e519c763cb7df9227610e18"
+    },
+    {
+      "episode_id": 71,
+      "stable_id": "tr_heav_sensor_f1",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000071,
+      "traj_seed": 96100071,
+      "n_steps": 450,
+      "total_reward": 92.10289690961838,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_f1.csv",
+      "sha256": "5c4eddd126710a6df42b679dc8b26edfa8798fa16cc330736b4677d77187ca2b"
+    },
+    {
+      "episode_id": 72,
+      "stable_id": "tr_heav_sensor_f2",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000072,
+      "traj_seed": 96100072,
+      "n_steps": 450,
+      "total_reward": 111.32072737808127,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_f2.csv",
+      "sha256": "4573ee1f7df45f93f950d3359dd8821b91baf5ac899f984733d956df10f07969"
+    },
+    {
+      "episode_id": 73,
+      "stable_id": "tr_heav_sensor_f3",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000073,
+      "traj_seed": 96100073,
+      "n_steps": 450,
+      "total_reward": 35.27958490395058,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_f3.csv",
+      "sha256": "bb08053318b1ffa5eb6678968953c59274d7b88a2512a002fb18f4ce4b02c7d1"
+    },
+    {
+      "episode_id": 74,
+      "stable_id": "tr_heav_sensor_f4",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000074,
+      "traj_seed": 96100074,
+      "n_steps": 450,
+      "total_reward": 113.99466391095845,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_f4.csv",
+      "sha256": "6e58fdd9e7588061a237a3cd9de04e38189f6b3e583e31628866ff0a618d2146"
+    },
+    {
+      "episode_id": 75,
+      "stable_id": "tr_heav_sensor_d0",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000075,
+      "traj_seed": 96100075,
+      "n_steps": 450,
+      "total_reward": -38.30593221296711,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_d0.csv",
+      "sha256": "5f774d372af3825acab85b735926e522729f092c091c20af00dce69f2678bcb3"
+    },
+    {
+      "episode_id": 76,
+      "stable_id": "tr_heav_sensor_d1",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000076,
+      "traj_seed": 96100076,
+      "n_steps": 450,
+      "total_reward": -44.418367268877645,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_d1.csv",
+      "sha256": "2ab5e0bda1f9fc19d9b97fbf26eeba71b545874ff0d1bef644cf089d38ae6434"
+    },
+    {
+      "episode_id": 77,
+      "stable_id": "tr_heav_sensor_d2",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000077,
+      "traj_seed": 96100077,
+      "n_steps": 450,
+      "total_reward": -48.50217014534392,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_d2.csv",
+      "sha256": "19d61b39349a097623003e2749ddf012d7f33b18e9e415284ca90dfdbcfa46ec"
+    },
+    {
+      "episode_id": 78,
+      "stable_id": "tr_heav_sensor_d3",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000078,
+      "traj_seed": 96100078,
+      "n_steps": 450,
+      "total_reward": 15.711737260728281,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_d3.csv",
+      "sha256": "d82b5e1e2ced02f4533954ca01071fcf0c95ed15680986516994029ce053e9ff"
+    },
+    {
+      "episode_id": 79,
+      "stable_id": "tr_heav_sensor_d4",
+      "business": "sensor_data",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "sensor_data"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "sensor_data"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000079,
+      "traj_seed": 96100079,
+      "n_steps": 450,
+      "total_reward": -70.8495799103724,
+      "intent": [
+        9.999999747378752e-05,
+        0.5,
+        0.30000001192092896,
+        0.8500000238418579,
+        0.4000000059604645,
+        0.5,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.15000000596046448,
+        0.07500000298023224,
+        0.5
+      ],
+      "file": "episode_tr_heav_sensor_d4.csv",
+      "sha256": "07d2f671a7d3f2670e318f5e9e1dd4b3c8e2497616410ffc6d686bfc2c16ad52"
+    },
+    {
+      "episode_id": 80,
+      "stable_id": "tr_heav_file_t_f0",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000080,
+      "traj_seed": 96100080,
+      "n_steps": 450,
+      "total_reward": -125.15972351510563,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_f0.csv",
+      "sha256": "c8ca8a04db9971831bb8e798d41e24bd906393f13e80a418981b51ee3e9d1390"
+    },
+    {
+      "episode_id": 81,
+      "stable_id": "tr_heav_file_t_f1",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000081,
+      "traj_seed": 96100081,
+      "n_steps": 450,
+      "total_reward": -79.3858225127888,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_f1.csv",
+      "sha256": "60e76c8dd255a8200f8df1e20e7cc7f82aa81e2f69e81254ef49e5b362f3ddbd"
+    },
+    {
+      "episode_id": 82,
+      "stable_id": "tr_heav_file_t_f2",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000082,
+      "traj_seed": 96100082,
+      "n_steps": 450,
+      "total_reward": -113.27743995596632,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_f2.csv",
+      "sha256": "d17f2f16bbe017f79063f9d5dcf54b86e60dcad4cbe87c1fd1e24d72d554a806"
+    },
+    {
+      "episode_id": 83,
+      "stable_id": "tr_heav_file_t_f3",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000083,
+      "traj_seed": 96100083,
+      "n_steps": 450,
+      "total_reward": -59.303056123511766,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_f3.csv",
+      "sha256": "40d22c17cbd03d0466a2f20524ea9feda522939da1700e196ee41a58ae396d1b"
+    },
+    {
+      "episode_id": 84,
+      "stable_id": "tr_heav_file_t_f4",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000084,
+      "traj_seed": 96100084,
+      "n_steps": 450,
+      "total_reward": -92.25376879427861,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_f4.csv",
+      "sha256": "99554c19f27e8f1a77e2f8a597a90b2108354197c7a1c37d939ff2632fb449cf"
+    },
+    {
+      "episode_id": 85,
+      "stable_id": "tr_heav_file_t_d0",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000085,
+      "traj_seed": 96100085,
+      "n_steps": 450,
+      "total_reward": -19.48687660940059,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_d0.csv",
+      "sha256": "874e991a53c3aa544c0f70f951d85b05bb58b8bafb1fa3fc26d662db021f921d"
+    },
+    {
+      "episode_id": 86,
+      "stable_id": "tr_heav_file_t_d1",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000086,
+      "traj_seed": 96100086,
+      "n_steps": 450,
+      "total_reward": -94.430782845998,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_d1.csv",
+      "sha256": "a7c706beba57cd36e443e252722339252b3e6d592dc34bfb666808f381b3d81b"
+    },
+    {
+      "episode_id": 87,
+      "stable_id": "tr_heav_file_t_d2",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000087,
+      "traj_seed": 96100087,
+      "n_steps": 450,
+      "total_reward": -114.27848748537924,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_d2.csv",
+      "sha256": "7b8de93e7db8b6c867bf5d60ed323d4f268a99beb35429e79a69fedb18e325b4"
+    },
+    {
+      "episode_id": 88,
+      "stable_id": "tr_heav_file_t_d3",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000088,
+      "traj_seed": 96100088,
+      "n_steps": 450,
+      "total_reward": -131.70003477284456,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_d3.csv",
+      "sha256": "4b82b79ca4d7dd602292ae932b182d8b2910a090ae3e46177e10dd1d88b3d21c"
+    },
+    {
+      "episode_id": 89,
+      "stable_id": "tr_heav_file_t_d4",
+      "business": "file_transfer",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "file_transfer"
+        },
+        {
+          "start_step": 150,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 300,
+          "business": "video_streaming"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000089,
+      "traj_seed": 96100089,
+      "n_steps": 450,
+      "total_reward": -153.9244934459677,
+      "intent": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.20000000298023224,
+        0.8999999761581421,
+        0.25,
+        0.5,
+        0.550000011920929,
+        0.029999999329447746,
+        0.20000000298023224,
+        0.17499999701976776,
+        0.25
+      ],
+      "file": "episode_tr_heav_file_t_d4.csv",
+      "sha256": "350c8be71bbd845f5fcc1bb6060389a68aca5e10a54961af25b84102103ce784"
+    },
+    {
+      "episode_id": 90,
+      "stable_id": "tr_heav_safety_f0",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 0,
+      "env_seed": 96000090,
+      "traj_seed": 96100090,
+      "n_steps": 450,
+      "total_reward": -132.01064045506297,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_f0.csv",
+      "sha256": "39d9a8ac6c573d09cdd460cf629423d4d7555f4f94a55872f9f658f724f331a4"
+    },
+    {
+      "episode_id": 91,
+      "stable_id": "tr_heav_safety_f1",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 1,
+      "env_seed": 96000091,
+      "traj_seed": 96100091,
+      "n_steps": 450,
+      "total_reward": -84.5564977709195,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_f1.csv",
+      "sha256": "dbd70045533337534de14e37ff72c4aaf88e7f4b7e2bf407da98bf6c5bcbdc3e"
+    },
+    {
+      "episode_id": 92,
+      "stable_id": "tr_heav_safety_f2",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 2,
+      "env_seed": 96000092,
+      "traj_seed": 96100092,
+      "n_steps": 450,
+      "total_reward": -72.81768287927767,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_f2.csv",
+      "sha256": "c4154355bf5ad1ddda399e120a1c3c91176b2f7542fa5c289f09ce1f3d4b5fdf"
+    },
+    {
+      "episode_id": 93,
+      "stable_id": "tr_heav_safety_f3",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 3,
+      "env_seed": 96000093,
+      "traj_seed": 96100093,
+      "n_steps": 450,
+      "total_reward": -52.37740857810415,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_f3.csv",
+      "sha256": "5df56dc1b24eafb60a178c76828ff1aa2dc5365cf87469337a72e96ca2967263"
+    },
+    {
+      "episode_id": 94,
+      "stable_id": "tr_heav_safety_f4",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "fixed",
+      "business_sequence": null,
+      "replica": 4,
+      "env_seed": 96000094,
+      "traj_seed": 96100094,
+      "n_steps": 450,
+      "total_reward": 48.31559050391961,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_f4.csv",
+      "sha256": "0698ac71e97e3481d9d856043f16dbfc9ebaa5d13eed8c84ac27d82d12034ea3"
+    },
+    {
+      "episode_id": 95,
+      "stable_id": "tr_heav_safety_d0",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 0,
+      "env_seed": 96000095,
+      "traj_seed": 96100095,
+      "n_steps": 450,
+      "total_reward": -69.85503933774964,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_d0.csv",
+      "sha256": "462b9360d3f083ca6d2b2c29727c0af84b95ebd44b3fa84cb953335d1a90a0e2"
+    },
+    {
+      "episode_id": 96,
+      "stable_id": "tr_heav_safety_d1",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 1,
+      "env_seed": 96000096,
+      "traj_seed": 96100096,
+      "n_steps": 450,
+      "total_reward": -46.679845819152085,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_d1.csv",
+      "sha256": "3d1ffd246f84c60726ff89e9399730ac1afe95d0ac512f1c5889a63a48464261"
+    },
+    {
+      "episode_id": 97,
+      "stable_id": "tr_heav_safety_d2",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 2,
+      "env_seed": 96000097,
+      "traj_seed": 96100097,
+      "n_steps": 450,
+      "total_reward": -39.25724995515582,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_d2.csv",
+      "sha256": "fa64eb54d3742a4652f0b401397a1dccbda06cea9d83fc325add0a3d7093dae0"
+    },
+    {
+      "episode_id": 98,
+      "stable_id": "tr_heav_safety_d3",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 3,
+      "env_seed": 96000098,
+      "traj_seed": 96100098,
+      "n_steps": 450,
+      "total_reward": -68.01688133687315,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_d3.csv",
+      "sha256": "cfdaea269fc69b4d81ef3d119c57b7ca45d3f4c9cbb0012502dc24bf1e9c6e9a"
+    },
+    {
+      "episode_id": 99,
+      "stable_id": "tr_heav_safety_d4",
+      "business": "safety_message",
+      "scenario": "heavy_weather_partial_obs",
+      "business_schedule": "dynamic",
+      "business_sequence": [
+        {
+          "start_step": 0,
+          "business": "safety_message"
+        },
+        {
+          "start_step": 150,
+          "business": "video_streaming"
+        },
+        {
+          "start_step": 300,
+          "business": "safety_message"
+        }
+      ],
+      "replica": 4,
+      "env_seed": 96000099,
+      "traj_seed": 96100099,
+      "n_steps": 450,
+      "total_reward": -142.79069727199735,
+      "intent": [
+        9.999999747378752e-05,
+        0.05000000074505806,
+        0.10000000149011612,
+        0.949999988079071,
+        0.019999999552965164,
+        0.5,
+        0.029999999329447746,
+        0.15000000596046448,
+        0.5199999809265137,
+        0.5,
+        0.008333333767950535
+      ],
+      "file": "episode_tr_heav_safety_d4.csv",
+      "sha256": "d39a2acf5da14b585c5c946597270af2d5e3c616df768e3a3a43d1fd3908248e"
+    }
+  ],
+  "quota": {
+    "video_streaming": 20,
+    "voice_call": 20,
+    "sensor_data": 20,
+    "file_transfer": 20,
+    "safety_message": 20
+  }
+}

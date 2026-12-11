@@ -1,0 +1,35 @@
+{
+  "route": "service_v3_development",
+  "information_condition": "full",
+  "scenario_variant": {
+    "budget_scale": 1.0,
+    "gap_scale": 1.0
+  },
+  "experiment_role": "main",
+  "scoring_protocol": {
+    "protocol_id": "maritime_service_v3_1_20260930",
+    "contract_sha256": "db4272e2436bc24cd01563cc33a4ff51e9d4b767f3c29d780a3f3219f2c779bd",
+    "source_sha256": "40fabf39112742852d4248e1de91b56acad6a0f956e85712c5e2f8571c985764",
+    "runtime_sha256": "c1a9edb091c4a66d2335a6778751ee575c7aa5ba6307bb6663c07e07659b42a0",
+    "launcher_sha256": "4f734a3222fc73022fd593ed5a04c88d76ac4303270f91584ce3a422894b95fc"
+  },
+  "methods": [
+    "TOPSIS",
+    "Vanilla-DQN",
+    "Vanilla-DT",
+    "RG-MD-ICDT"
+  ],
+  "rng_mode": "time_network_indexed",
+  "model_seeds": [
+    0,
+    7,
+    42
+  ],
+  "train_episodes": 100,
+  "val_episodes": 20,
+  "dev_episodes": 20,
+  "duration_s": 900,
+  "dt_epochs": 20,
+  "data_seed": 3000000,
+  "stage": "development"
+}

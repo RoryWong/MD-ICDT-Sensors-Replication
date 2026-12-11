@@ -1,0 +1,22 @@
+{
+  "stage_id": "stage100_preliminary_20261007",
+  "role": "preliminary_independent_evaluation",
+  "authorized_change": "User requested first 100 environments before deciding further evaluation; training unchanged",
+  "parent_protocol": "protocol.json",
+  "environment_manifest": "stage100_environment_manifest.json",
+  "independent_environments": 100,
+  "cells": 3100,
+  "model_seeds": [
+    0,
+    7,
+    42,
+    101,
+    202
+  ],
+  "strata": 20,
+  "environments_per_stratum": 5,
+  "selection": "replica < 5, all strata retained, outcome-independent",
+  "original_200_plan_preserved": true,
+  "statistics": "original endpoints and crossed bootstrap retained, exploratory preliminary interpretation",
+  "later_evaluation": "Remaining 100 are not yet authorized to run automatically. If models or selection are changed after this stage, this subset is development evidence; reserved environments require a newly frozen plan. Pooled 200 results after outcome-dependent continuation are not automatically fixed-sample confirmatory evidence."
+}

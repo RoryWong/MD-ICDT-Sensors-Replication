@@ -1,0 +1,508 @@
+{
+  "manifest_version": "service_v3_4_pilot_complex_20261001",
+  "date": "2026-10-01",
+  "status": "pilot_3seed_complex",
+  "protocol_id": "maritime_service_v3_1_20260930",
+  "seed_scheme": "pilot_complex_namespace_95000000",
+  "businesses": [
+    "video_streaming",
+    "voice_call",
+    "sensor_data",
+    "file_transfer",
+    "safety_message"
+  ],
+  "scenarios": [
+    "open_sea_variable",
+    "heavy_weather_partial_obs"
+  ],
+  "dynamic_business": {
+    "note": "pre-frozen schedule; initial business is the label, full sequence stored per env"
+  },
+  "model_seeds": [
+    0,
+    7,
+    42
+  ],
+  "shared_env_contract": "fixed/dynamic schedule per family; env/traj seeds disjoint across train/val/dev; complex scenarios only (open_sea/heavy_weather)",
+  "train": {
+    "base_env": 95000000,
+    "envs": [
+      {
+        "stable_id": "open_sea_variable__video_streaming__rep00_fixed",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 95000000,
+        "traj_seed": 96000000
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep01_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 95000001,
+        "traj_seed": 96000001
+      },
+      {
+        "stable_id": "open_sea_variable__file_transfer__rep02_dyn",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "dynamic",
+        "replica": 2,
+        "env_seed": 95000002,
+        "traj_seed": 96000002,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "file_transfer"
+          },
+          {
+            "start_step": 150,
+            "business": "safety_message"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep03_dyn",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "dynamic",
+        "replica": 3,
+        "env_seed": 95000003,
+        "traj_seed": 96000003,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "video_streaming"
+          },
+          {
+            "start_step": 150,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 300,
+            "business": "sensor_data"
+          }
+        ]
+      },
+      {
+        "stable_id": "open_sea_variable__safety_message__rep04_fixed",
+        "scenario": "open_sea_variable",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 4,
+        "env_seed": 95000004,
+        "traj_seed": 96000004
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep05_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 5,
+        "env_seed": 95000005,
+        "traj_seed": 96000005
+      },
+      {
+        "stable_id": "open_sea_variable__video_streaming__rep06_dyn",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "dynamic",
+        "replica": 6,
+        "env_seed": 95000006,
+        "traj_seed": 96000006,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "video_streaming"
+          },
+          {
+            "start_step": 150,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 300,
+            "business": "sensor_data"
+          }
+        ]
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep07_dyn",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "dynamic",
+        "replica": 7,
+        "env_seed": 95000007,
+        "traj_seed": 96000007,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 150,
+            "business": "sensor_data"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      },
+      {
+        "stable_id": "open_sea_variable__file_transfer__rep08_fixed",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 8,
+        "env_seed": 95000008,
+        "traj_seed": 96000008
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__safety_message__rep09_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 9,
+        "env_seed": 95000009,
+        "traj_seed": 96000009
+      },
+      {
+        "stable_id": "open_sea_variable__voice_call__rep10_dyn",
+        "scenario": "open_sea_variable",
+        "business": "voice_call",
+        "business_schedule": "dynamic",
+        "replica": 10,
+        "env_seed": 95000010,
+        "traj_seed": 96000010,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 150,
+            "business": "sensor_data"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__file_transfer__rep11_dyn",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "file_transfer",
+        "business_schedule": "dynamic",
+        "replica": 11,
+        "env_seed": 95000011,
+        "traj_seed": 96000011,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "file_transfer"
+          },
+          {
+            "start_step": 150,
+            "business": "safety_message"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      }
+    ]
+  },
+  "val": {
+    "base_env": 95000100,
+    "envs": [
+      {
+        "stable_id": "open_sea_variable__video_streaming__rep00_fixed",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 95000100,
+        "traj_seed": 96000100
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep01_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 95000101,
+        "traj_seed": 96000101
+      },
+      {
+        "stable_id": "open_sea_variable__file_transfer__rep02_dyn",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "dynamic",
+        "replica": 2,
+        "env_seed": 95000102,
+        "traj_seed": 96000102,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "file_transfer"
+          },
+          {
+            "start_step": 150,
+            "business": "safety_message"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep03_dyn",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "dynamic",
+        "replica": 3,
+        "env_seed": 95000103,
+        "traj_seed": 96000103,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "video_streaming"
+          },
+          {
+            "start_step": 150,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 300,
+            "business": "sensor_data"
+          }
+        ]
+      },
+      {
+        "stable_id": "open_sea_variable__safety_message__rep04_fixed",
+        "scenario": "open_sea_variable",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 4,
+        "env_seed": 95000104,
+        "traj_seed": 96000104
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep05_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 5,
+        "env_seed": 95000105,
+        "traj_seed": 96000105
+      }
+    ]
+  },
+  "dev": {
+    "base_env": 95000200,
+    "envs": [
+      {
+        "stable_id": "open_sea_variable__video_streaming__rep00_fixed",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 95000200,
+        "traj_seed": 96000200
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep01_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 95000201,
+        "traj_seed": 96000201
+      },
+      {
+        "stable_id": "open_sea_variable__file_transfer__rep02_dyn",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "dynamic",
+        "replica": 2,
+        "env_seed": 95000202,
+        "traj_seed": 96000202,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "file_transfer"
+          },
+          {
+            "start_step": 150,
+            "business": "safety_message"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep03_dyn",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "dynamic",
+        "replica": 3,
+        "env_seed": 95000203,
+        "traj_seed": 96000203,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "video_streaming"
+          },
+          {
+            "start_step": 150,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 300,
+            "business": "sensor_data"
+          }
+        ]
+      },
+      {
+        "stable_id": "open_sea_variable__safety_message__rep04_fixed",
+        "scenario": "open_sea_variable",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 4,
+        "env_seed": 95000204,
+        "traj_seed": 96000204
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep05_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 5,
+        "env_seed": 95000205,
+        "traj_seed": 96000205
+      },
+      {
+        "stable_id": "open_sea_variable__video_streaming__rep06_dyn",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "dynamic",
+        "replica": 6,
+        "env_seed": 95000206,
+        "traj_seed": 96000206,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "video_streaming"
+          },
+          {
+            "start_step": 150,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 300,
+            "business": "sensor_data"
+          }
+        ]
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep07_dyn",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "dynamic",
+        "replica": 7,
+        "env_seed": 95000207,
+        "traj_seed": 96000207,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 150,
+            "business": "sensor_data"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      },
+      {
+        "stable_id": "open_sea_variable__file_transfer__rep08_fixed",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 8,
+        "env_seed": 95000208,
+        "traj_seed": 96000208
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__safety_message__rep09_fixed",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 9,
+        "env_seed": 95000209,
+        "traj_seed": 96000209
+      },
+      {
+        "stable_id": "open_sea_variable__voice_call__rep10_dyn",
+        "scenario": "open_sea_variable",
+        "business": "voice_call",
+        "business_schedule": "dynamic",
+        "replica": 10,
+        "env_seed": 95000210,
+        "traj_seed": 96000210,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "voice_call"
+          },
+          {
+            "start_step": 150,
+            "business": "sensor_data"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      },
+      {
+        "stable_id": "heavy_weather_partial_obs__file_transfer__rep11_dyn",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "file_transfer",
+        "business_schedule": "dynamic",
+        "replica": 11,
+        "env_seed": 95000211,
+        "traj_seed": 96000211,
+        "business_sequence": [
+          {
+            "start_step": 0,
+            "business": "file_transfer"
+          },
+          {
+            "start_step": 150,
+            "business": "safety_message"
+          },
+          {
+            "start_step": 300,
+            "business": "video_streaming"
+          }
+        ]
+      }
+    ]
+  }
+}

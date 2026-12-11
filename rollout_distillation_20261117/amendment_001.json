@@ -1,0 +1,7 @@
+{
+  "reason": "JSON serialization fix for numpy scalar metrics; training, selection and environments unchanged; no confirmation executed",
+  "original_freeze_sha256": "8a24c5a91b7215fce291e8d6e6e49fc9ced7a6090f8e459207ca9e4a1f53a019",
+  "file": "rollout_distillation_20261117\\common.py",
+  "old": "05639e35d9ba9b447c982fcdadb1303d62536e7dee8b69e17ba0281f3b2cfc0e",
+  "new": "d594c96d65d317c6839c401628dae384ffda854a8f6ab3f1ff7ffdee5592111f"
+}

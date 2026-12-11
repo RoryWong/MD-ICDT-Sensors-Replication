@@ -1,0 +1,11 @@
+﻿group,condition,episodes,source_type
+A,baseline,3100,closed_loop
+B,baseline,1500,closed_loop
+C,baseline,1000,closed_loop
+D,baseline,120,closed_loop
+D,budget_half,120,closed_loop
+D,budget_double,120,closed_loop
+D,delay_half,120,closed_loop
+D,delay_double,120,closed_loop
+D,account_budget_half,120,fixed_trajectory
+D,account_budget_double,120,fixed_trajectory

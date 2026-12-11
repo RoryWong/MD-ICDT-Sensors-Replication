@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "scoring_lock_sha256": "0ed14ea49f5037e80d17b1ac2fe0fdb469fc9683b58f96cc0d59a4ec3d82478e",
+  "matched_old_executor_physics": true,
+  "independent_closed_loop_episodes": 6200,
+  "fixed_budget_replays": 240,
+  "independent_decision_steps": 2790000,
+  "groups": {
+    "A": {
+      "baseline": {
+        "environments": 100,
+        "episodes": 3100,
+        "decision_steps": 1395000,
+        "fixed_trajectory": false
+      }
+    },
+    "B": {
+      "baseline": {
+        "environments": 100,
+        "episodes": 1500,
+        "decision_steps": 675000,
+        "fixed_trajectory": false
+      }
+    },
+    "C": {
+      "baseline": {
+        "environments": 100,
+        "episodes": 1000,
+        "decision_steps": 450000,
+        "fixed_trajectory": false
+      }
+    },
+    "D": {
+      "baseline": {
+        "environments": 20,
+        "episodes": 120,
+        "decision_steps": 54000,
+        "fixed_trajectory": false
+      },
+      "budget_half": {
+        "environments": 20,
+        "episodes": 120,
+        "decision_steps": 54000,
+        "fixed_trajectory": false
+      },
+      "budget_double": {
+        "environments": 20,
+        "episodes": 120,
+        "decision_steps": 54000,
+        "fixed_trajectory": false
+      },
+      "delay_half": {
+        "environments": 20,
+        "episodes": 120,
+        "decision_steps": 54000,
+        "fixed_trajectory": false
+      },
+      "delay_double": {
+        "environments": 20,
+        "episodes": 120,
+        "decision_steps": 54000,
+        "fixed_trajectory": false
+      },
+      "account_budget_half": {
+        "environments": 20,
+        "episodes": 120,
+        "decision_steps": 54000,
+        "fixed_trajectory": true
+      },
+      "account_budget_double": {
+        "environments": 20,
+        "episodes": 120,
+        "decision_steps": 54000,
+        "fixed_trajectory": true
+      }
+    }
+  },
+  "a_main_chunks_reused": 32
+}

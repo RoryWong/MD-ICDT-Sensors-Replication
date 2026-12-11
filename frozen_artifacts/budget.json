@@ -1,0 +1,104 @@
+{
+  "common_train_environments": 100,
+  "common_train_transitions": 45000,
+  "dqn_online_transition_budget": 45000,
+  "dt_offline_unique_transition_budget": 45000,
+  "rg_behavior_source": "C:\\Users\\PRTS\\Documents\\\u6d77\u4e0a\u591a\u6a21\u901a\u4fe1\u4eff\u771f\u4e0e\u7b97\u6cd5\\experiment_systems\\service_v3_8\\runs\\v38_stage_c_100env_20261004\\common\\data\\train",
+  "rg_absolute_and_d2_branches": "additional simulator supervision; report separately, not equal interaction cost",
+  "model_seeds": [
+    0,
+    7,
+    42
+  ],
+  "environment": {
+    "step_s": 2,
+    "episode_duration_s": 900,
+    "service_type": "video_streaming",
+    "intent_vector": null,
+    "traj_type": "A",
+    "env_seed": null,
+    "traj_seed": null,
+    "initial_network": null,
+    "observation_noise": true,
+    "snr_noise_std_db": 1.5,
+    "throughput_noise_relative": 0.05,
+    "latency_noise_relative": 0.05,
+    "plr_noise_absolute": 0.005,
+    "measurement_delay_steps": 1,
+    "scan_interval_steps": {
+      "LTE": 5,
+      "SAT_LEO": 5,
+      "SAT_GEO": 10,
+      "LoRa": 10,
+      "VHF": 5
+    },
+    "dynamic_network_conditions": true,
+    "network_condition_intensity": 1.0,
+    "condition_event_rate_multiplier": 1.0,
+    "transient_event_rate_multiplier": 1.0,
+    "event_duration_multiplier": 1.0,
+    "correlated_weather_rate_per_hour": 0.0,
+    "persistent_fault_rate_per_hour": 0.0,
+    "generator_condition_schedule": null,
+    "observation_dropout_prob": 0.0,
+    "event_observation_dropout_scale": 0.0,
+    "intent_schedule": null,
+    "handover_delay_steps": {
+      "LTE": {
+        "LTE": 0,
+        "SAT_LEO": 2,
+        "SAT_GEO": 4,
+        "LoRa": 4,
+        "VHF": 2
+      },
+      "SAT_LEO": {
+        "LTE": 2,
+        "SAT_LEO": 0,
+        "SAT_GEO": 2,
+        "LoRa": 4,
+        "VHF": 2
+      },
+      "SAT_GEO": {
+        "LTE": 4,
+        "SAT_LEO": 2,
+        "SAT_GEO": 0,
+        "LoRa": 4,
+        "VHF": 2
+      },
+      "LoRa": {
+        "LTE": 4,
+        "SAT_LEO": 4,
+        "SAT_GEO": 4,
+        "LoRa": 0,
+        "VHF": 2
+      },
+      "VHF": {
+        "LTE": 2,
+        "SAT_LEO": 2,
+        "SAT_GEO": 2,
+        "LoRa": 2,
+        "VHF": 0
+      }
+    },
+    "handover_failure_prob": 0,
+    "split_rng_streams": true,
+    "indexed_rng_streams": true,
+    "min_dwell_steps": 5,
+    "handover_outage": true,
+    "handover_outage_tput_factor": 0.1,
+    "handover_outage_lat_factor": 3.0,
+    "handover_outage_plr_add": 0.15,
+    "lambda_handover": 0.1,
+    "lambda_outage": 0.0,
+    "first_step_from_nolink_cost": false,
+    "availability_threshold": 0.5
+  },
+  "methods": [
+    "TOPSIS",
+    "Vanilla-DQN",
+    "Vanilla-DT",
+    "RG-MD-ICDT"
+  ],
+  "paper_claim_allowed": false,
+  "data_contract": "manifest_driven_exact_quota_fixed_business"
+}

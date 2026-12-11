@@ -1,0 +1,38 @@
+{
+  "suite": "B",
+  "phase": "all",
+  "smoke": false,
+  "lock_sha256": "0ed14ea49f5037e80d17b1ac2fe0fdb469fc9683b58f96cc0d59a4ec3d82478e",
+  "scoring": {
+    "id": "duration_cost_068_005_002_010_015_20261203",
+    "weights": {
+      "physical_outage": 0.68,
+      "available_hard_failure": 0.05,
+      "available_soft_failure": 0.02,
+      "excess_service_gap": 0.1,
+      "budget_adjusted_cost": 0.15
+    },
+    "cost_saturation_budget_multiple": 2.0,
+    "availability_weight_sensitivity": [],
+    "scope": "post-run evaluation only",
+    "reference_weights": {
+      "physical_outage": 0.5,
+      "available_hard_failure": 0.18,
+      "available_soft_failure": 0.07,
+      "excess_service_gap": 0.15,
+      "budget_adjusted_cost": 0.1
+    }
+  },
+  "sources": {
+    "baseline": {
+      "complete_sha256": "6697b27e2a865698aeab9ca08d01f78b564145b3e1eace8c6eaef5eab77ecf85",
+      "episodes": 1500
+    }
+  },
+  "outputs_sha256": {
+    "per_episode_scores.csv.gz": "e50db04a6fb55641791254170f5b3babf97293e2107c77c2585ebb6d4241e971",
+    "means.csv": "38ec2acb23b6cf4f0e9534b64eb3221009e1aacd1a76737a5394090128c907a8",
+    "paired_contrasts.csv": "2b0e11cd68be7f86ca7d2867a003eef0dfe23c35d647cd2bcbb11ebbcb8d19c2",
+    "exposure.csv": "54a1eb3f9d2e50c69b862fca581228eedf164bb5b92ce407b8b5b204a81e9b56"
+  }
+}

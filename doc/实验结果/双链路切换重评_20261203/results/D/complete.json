@@ -1,0 +1,63 @@
+{
+  "suite": "D",
+  "phase": "all",
+  "smoke": false,
+  "lock_sha256": "0ed14ea49f5037e80d17b1ac2fe0fdb469fc9683b58f96cc0d59a4ec3d82478e",
+  "scoring": {
+    "id": "duration_cost_068_005_002_010_015_20261203",
+    "weights": {
+      "physical_outage": 0.68,
+      "available_hard_failure": 0.05,
+      "available_soft_failure": 0.02,
+      "excess_service_gap": 0.1,
+      "budget_adjusted_cost": 0.15
+    },
+    "cost_saturation_budget_multiple": 2.0,
+    "availability_weight_sensitivity": [],
+    "scope": "post-run evaluation only",
+    "reference_weights": {
+      "physical_outage": 0.5,
+      "available_hard_failure": 0.18,
+      "available_soft_failure": 0.07,
+      "excess_service_gap": 0.15,
+      "budget_adjusted_cost": 0.1
+    }
+  },
+  "sources": {
+    "baseline": {
+      "complete_sha256": "c6a6357e923e1343bc5926497dec94fa8665a73192a6e25fd8c5ca208921e01d",
+      "episodes": 120
+    },
+    "budget_half": {
+      "complete_sha256": "0c7db61e5dad7f5a9a9423b3ce296261039af71758c58bf49baaee53cc86480e",
+      "episodes": 120
+    },
+    "budget_double": {
+      "complete_sha256": "590ac4d665ddce146e4359c144b4d2e20182f8b2c50405a70b8e146173076d92",
+      "episodes": 120
+    },
+    "delay_half": {
+      "complete_sha256": "940c771e33a6b3a682d70823f54be1aa64b6ceafef8cafee462f23aa55d9c7ed",
+      "episodes": 120
+    },
+    "delay_double": {
+      "complete_sha256": "388c84ad82fdea8647459373012596983983f5a0b9a7a2e5881548527c2e10d3",
+      "episodes": 120
+    },
+    "account_budget_half": {
+      "complete_sha256": "b5f3b8aa8eca84453fab3e17f0fd82ca49fa5b4d405db310a743b886ad955918",
+      "episodes": 120
+    },
+    "account_budget_double": {
+      "complete_sha256": "8bcba483e73ede5ca49d5f04b8b9d2c9a3b224fe23077beb33d4f4ede13aca1a",
+      "episodes": 120
+    }
+  },
+  "outputs_sha256": {
+    "per_episode_scores.csv.gz": "2ae0dd7ee021ad864d63f3ef37adef5f240b02e724587970619383c0f48bee71",
+    "means.csv": "a217a51d71474cab9c845389914daba1bf6379e7472912a113a5182796edff36",
+    "paired_contrasts.csv": "f1aff25fdbaed5ed176b109981d6d0b4f8413bb3663719fdac4b94966f6dda7b",
+    "exposure.csv": "2193e651fc339a06ee7f6be1e25b6cf912e473b3996064c828fa3e3cfec194e7",
+    "condition_effects.csv": "1eaf8babdfb47cbb008d0e61175b921275da47bf5a1674f320437776884c0c40"
+  }
+}

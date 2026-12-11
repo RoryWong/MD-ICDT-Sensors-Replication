@@ -1,0 +1,4 @@
+# Preserve the exact bytes used by the frozen-source and result checks.
+* -text
+/formal_validation_20261006/sealed_system/runs/reference_v38/common/data/train/merged_data.csv filter=lfs diff=lfs merge=lfs -text
+/supervision_ablation_20261012/sealed_system/runs/imported_reference/common/data/train/merged_data.csv filter=lfs diff=lfs merge=lfs -text

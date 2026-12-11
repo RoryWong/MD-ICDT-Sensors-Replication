@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "seed": 0,
+      "selected_epoch": 3,
+      "validation_episodes": 400,
+      "sha256": "08c1c14f0a8c70d83872f33d031ef0b2b1ccbaaf2c4b1fa3f00c068c91c27e6c"
+    },
+    {
+      "seed": 7,
+      "selected_epoch": 4,
+      "validation_episodes": 400,
+      "sha256": "a5c953f120e7e245da61f8fc8e84ea30c61d5c8d48cf90c9e5811aea8d85b756"
+    },
+    {
+      "seed": 42,
+      "selected_epoch": 7,
+      "validation_episodes": 400,
+      "sha256": "954bac2536bdcd25bedb2bf536cb4795ba37a4b91e184dda50303173bb7f7c44"
+    },
+    {
+      "seed": 101,
+      "selected_epoch": 14,
+      "validation_episodes": 400,
+      "sha256": "0014169747bfddb3244d3f431aa60947b6b1264fdadb7a1726bfe7a6ad7e5b19"
+    },
+    {
+      "seed": 202,
+      "selected_epoch": 6,
+      "validation_episodes": 400,
+      "sha256": "e41b3448237e5d04d191d150b22e172d6cdbe162df95d62c9a2aa5761689652d"
+    }
+  ],
+  "selection_only_original_validation": true,
+  "parent_inputs_verified": true
+}

@@ -1,0 +1,15 @@
+{
+  "experiment_contract.json": "68ee1376338cc8d2f62f6a6a29236bdb2fda74cf8587ba9bed4e435d9153f09e",
+  "confirmation_environments.json": "1171472935afb9a5eda19030690ad90c6a57a1eb9cbcc1afe77e8d79bced2ff4",
+  "parent_asset_sources.json": "7a70a6cbc2cc430b8085a29bfca93bbe50c99f8b8ac4f8a8e9c16cfea39cf9f3",
+  "sealed_system/protocol.json": "5389931557600730cba2347c86947b45a2c6e4f03051f0f67003a63c0e31aba0",
+  "sealed_system/source_manifest.json": "af1836ad56893e4138745b16e84885adfa500ef2c6691c4c92487070fdf360d6",
+  "sealed_system/runtime.py": "012405ff47702a8dda4ab6c9b7d056b1f9dca5fe6713067ce2d3ed9c3d48f8f2",
+  "sealed_system/launch.py": "75e358dde6997af9d0c67119357cb58a7e1a4fc208d5f69a49b8887d22959620",
+  "run_pipeline.py": "62f0455918471bb263fe94d16d0b9f9046ba1a6f2ed7fe8e5440cdfcf6ec1621",
+  "evaluate_confirmation.py": "178da3128d4650a38aa698c655a71f5fd7a6921d16439485f2449716dabbefde",
+  "summarize_results.py": "6e49171982445d3d8966cd5c62e0d3b01ec9223a6de08cfe39db54ab0f44072b",
+  "test_supervision_ablation.py": "ee0387659dfd847dcaec35d4a0a16354fefdb8c76d8cef5eba75901f1eab767e",
+  "sealed_system/runs/imported_reference/.artifacts.json": "40dad1999f461265bc33b42b58c17df8f2f78e387dbac6932b181239a33b1f3b",
+  "sealed_system/runs/imported_full/.artifacts.json": "a78aa19cda9224a98e4e251e9b4b372484f60ce3cfd070f7cd1f349dd2e3c7cc"
+}

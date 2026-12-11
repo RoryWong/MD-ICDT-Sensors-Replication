@@ -1,0 +1,18 @@
+{
+  "full_audit_sha256": "f7a87fa0267fd1dd55d67e3cf08d079730d77d3b27fd215648a12859129c562d",
+  "matched_prior_csv_sha256": "be9c3257123208156e0915ebb97bac97826b706b7e54035e80739bf27308036e",
+  "data_sha256": {
+    "per_episode_by_business.csv.gz": "fe756958141f6b62a8768c6dcba48e7bb2d9ecff4d2face2958e09bd2003d284",
+    "means.csv": "ea2a62a29bf3d87782a0e63f2e574a010bfa6d55b12c9c3a3aee30b209ac3b5f",
+    "paired_contrasts.csv": "bf6a48d4b0da2ca74c0784a504d8c84cede6c3b97cda77606f9da0e2e5fb677f",
+    "business_exposure.csv": "1067426b165b2bffaeb4ae92dd35aad98c398dda26284795bb068d3bdec3fb7a",
+    "coverage.csv": "044a8dc58ba7bfb4f758a191cfa9a133db53a8539e726d2bd9f90678c388830d",
+    "A_main_subgroups.csv": "6f4bb1a86db8bc41bea7a3fb515dcb82370a6e81bab7604c629e95f0a63cb40b",
+    "D_condition_effects.csv": "e5cb6a0dcaa0957ea02549552c277d73c496d90397b3bf4ef3c7f2d4eae02051",
+    "executor_changes_by_method.csv": "4ed19465100206726bfd11b156a011a58cc09b15e964aa38258092a435d60684",
+    "executor_effect_on_method_gaps.csv": "10fddaa4c85fa46849303c4d0672bb72c8005e0500642962e9e35eb72c0c89fa",
+    "all_method_metrics.csv": "b6842f42bd62b763d2278488ee9e1f89fc4aa07ece8275e610ac6d0d2d580435",
+    "paired_score_contributions.csv": "4a66100f4fabf189bcf9d9c5c0e107fc508a9e90844a9878955e6a4fb46cdada",
+    "scoring.json": "996adc768dbaa5733bbccfdc6198b48d27a815925608de233ab66a0fb7d025f6"
+  }
+}

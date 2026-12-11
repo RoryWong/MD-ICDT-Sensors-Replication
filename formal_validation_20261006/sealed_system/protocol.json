@@ -1,0 +1,66 @@
+{
+  "protocol_id": "maritime_service_v3_1_20260930",
+  "parent_protocol": "maritime_service_v3_20260930",
+  "reward_id": "service_budget_continuity_v3",
+  "evaluation_id": "service_contract_outcomes_v3",
+  "status": "development_only_d2_repair",
+  "d2_repair_scope": "fix per-anchor RTG condition, dimensionless single-reward preference, full anchor metadata, global RTG init; keep v3 scoring/11D contract/59D observation/full-no_intent semantics unchanged",
+  "business_thresholds": "Existing per-service/continuous-intent thresholds retained as simulation assumptions, not certified application SLAs",
+  "service_pass": "availability AND throughput>=minimum AND latency<=maximum AND packet_loss<=maximum; SNR is diagnostic, not an additional application failure threshold",
+  "physical_outage": "unavailable OR throughput<=0 OR packet_loss>=1",
+  "reward": {
+    "unavailable": -1.0,
+    "hard_violation": "-0.75 + 0.20*bounded_quality",
+    "soft_failure": "-0.50 + 0.40*bounded_quality",
+    "service_pass": "0.25+0.50*bounded_quality+cost_term",
+    "quality": "intent-weighted capped throughput + continuous nonincreasing latency/loss satisfaction; excludes cost and SNR",
+    "handover_event_cost": "current intent lambda_handover, at initiation only",
+    "extra_handover_time_penalty": 0.0,
+    "range_after_event_cost": [-1, 1],
+    "cost_term": "On service pass: .25*w_cost*(1-min(cost_rate/budget_rate,1)) - .05*w_cost*max(cost_rate-budget_rate,0)",
+    "continuity_penalty": ".10*min(1,max(gap_s-tolerance_s,0)/max(tolerance_s,step_s)); actual QoS failures only",
+    "cost_budget": "Average abstract cost credits/minute; no forced disconnect. Episode allowance integrates current intent budget over time."
+  },
+  "evaluation": {
+    "primary": ["qos_satisfaction_rate", "hard_violation_rate", "service_failure_rate", "max_service_failure_s"],
+    "secondary": [
+      "physical_outage_rate", "max_physical_outage_s", "handover_active_rate",
+      "handover_service_failure_rate", "mean_relative_network_cost", "switch_rate_per_hour",
+      "expense_credits", "allowed_budget_credits", "budget_overspend_credits",
+      "budget_rate_exceedance", "interruption_tolerance_exceedance", "tolerance_below_resolution_rate"
+    ],
+    "ranking": "No automatic weighted leaderboard; quality/risk first, efficiency tradeoffs reported separately",
+    "outage_rate": "compatibility alias for physical_outage_rate, never handover cost>0",
+    "task_completion": "not implemented; QoS proxies must not be called application completion/delivery probability"
+  },
+  "methods": ["TOPSIS", "Vanilla-DQN", "Vanilla-DT", "RG-MD-ICDT"],
+  "budget": "RG branch simulation separately accounted; no equal-total-budget claim",
+  "scenario_reporting": "per scenario and service, macro average separate; no post-hoc selection by winner",
+  "safety": "No deployment guarantee, no final-test claims, old artifacts forbidden",
+  "observation": {
+    "physical_and_past_outcomes": 59,
+    "intent": 11,
+    "dqn_input": 70,
+    "additional_state": "past accumulated service gap / 120 seconds, same for every algorithm"
+  },
+  "information_contract": {
+    "main": "All four methods receive current 11D intent and identical observed channel information",
+    "ablation": "no_intent: independently retrained; neural intent channels zeroed; TOPSIS fixed neutral prior; environment reward/requirements unchanged",
+    "return_condition": "Global validation-only initialization in BOTH DT policies and BOTH information conditions; no business-specific RTG side channel",
+    "historical_rewards": "Can indirectly convey business demand; no_intent means no explicit intent, not zero information about task"
+  },
+  "d2_contract": {
+    "rtg": "generation/training/deployment share global initial RTG; each anchor stores its actual recursively-decayed desired_return, normalized value, return_scale, accumulated reward, timestep, full 11D intent, source checkpoint sha256",
+    "recursion": "single shared recursion implementation (policy_mdict.observe); branch rollout recurses on actually-realized branch reward, never reads future return as a policy input",
+    "supervision_separation": "policy-condition RTG (recursive) is distinct from supervised future rollout return (outcomes)",
+    "preference_utility": "single dimensionless utility = candidate discounted return from the SAME v3 reward (service_budget_continuity_v3); NO addition of standardized return with uncalibrated physical rates",
+    "teacher": "fixed per-round checkpoint; direct-model-continuation; bootstrap greedy data labeled separately, never masquerading as D2",
+    "metadata": "service_type, actual intent, phase, legal mask, switch flag, candidate steps, termination/truncation, full/insufficient horizon, physical outage vs business outage recorded per anchor",
+    "isolation": "prefix replay determinism, branch-before-split, indexed CRN isolation, candidate-order permutation invariance",
+    "pure_gated": "pure vs gated must be tested on scenarios that actually trigger the risk gate; invalid protection counted separately",
+    "information": "full/no_intent enforced from data through actor/critic/fallback"
+  },
+  "business_contracts": "source/TA_PDT/configs/business_contracts.json",
+  "resolution": "2s step; voice .5s and safety 1s tolerances below resolution. Coarse exceedance is not verified sub-second continuity.",
+  "numerical_assumptions": "Budgets, gaps, tariffs and new reward coefficients are engineering assumptions; freeze before results, run 0.5/1/2 sensitivity."
+}

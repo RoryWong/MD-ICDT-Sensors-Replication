@@ -1,0 +1,79 @@
+{
+  "experiment_id": "supervision_ablation_20261012_v1",
+  "authorization": "User requested completion of supervision ablations",
+  "model_seeds": [
+    0,
+    7,
+    42,
+    101,
+    202
+  ],
+  "arms": {
+    "RG-MD-ICDT": {
+      "training": "reuse parent selected full model",
+      "target": "soft",
+      "horizon": "multi"
+    },
+    "RG-single-soft": {
+      "target": "soft",
+      "preference_horizon": 3,
+      "horizon_steps": 150,
+      "horizon_seconds": 300
+    },
+    "RG-multi-hard": {
+      "target": "hard",
+      "preference_horizon": null
+    }
+  },
+  "regression_control": "seed0 original multi-soft training reproduced before ablations; not another selected/evaluated arm",
+  "training": {
+    "start": "same actor warm-start within each seed",
+    "data": "parent actor/bootstrap/D2 exact bytes; no new branch simulation",
+    "epochs": 20,
+    "actor_batch": 512,
+    "critic_batch": 256,
+    "lr": 3e-05,
+    "critic_weight": 0.2,
+    "preference_weight": 0.15,
+    "temperature": 0.5,
+    "class_weights": [
+      0.7,
+      0.9,
+      1.5,
+      1.3,
+      0.9
+    ],
+    "actor_sample_cap": 12000,
+    "val_sample_cap": 3000,
+    "switch_anchor_weight": "same 1+1.5*(preferred!=current); preference_horizon can change which rows satisfy predicate; not held numerically constant",
+    "hard_ties": "argmax first legal maximizing index, predeclared"
+  },
+  "selection": "same original 20 validation envs, gated-v3 mean return, epochs1..20; no tuning using development/confirmation",
+  "deployment": "pure; risk/emergency=1.1, OOD=inf; external v4; realized v3 recursion",
+  "confirmation": {
+    "environments": 100,
+    "strata": 20,
+    "replicas_per_stratum": 5,
+    "cells": 1500,
+    "source": "unused replica5..9 complement of parent 200-manifest",
+    "parent_stage100_not_pooled": true
+  },
+  "primary": {
+    "metric": "v4_return",
+    "contrasts": [
+      "RG-MD-ICDT minus RG-single-soft",
+      "RG-MD-ICDT minus RG-multi-hard"
+    ],
+    "intervals": "paired crossed stratified bootstrap,20k,97.5% per contrast for family of two",
+    "rng": 10612001
+  },
+  "secondary": "QoS, hard, outage, expense, requested switches and max failure: descriptive95%; subgroup/seed descriptives",
+  "scope": "Pipeline-level effects at the specified settings; not full2x2 interaction test or proof vs modern DT algorithms",
+  "retain_all_arms_and_seeds": true,
+  "changed_sources": [
+    "TA_PDT/test_supervision_ablation.py",
+    "TA_PDT/train_mdict_d2.py",
+    "TA_PDT/train_mdict_preference.py"
+  ],
+  "runtime_lineage_amendment_explicit": true
+}

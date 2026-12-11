@@ -1,0 +1,52 @@
+{
+  "id": "rollout_distillation_20261117_v1",
+  "seeds": [
+    0,
+    7,
+    42,
+    101,
+    202
+  ],
+  "purpose": "simplification package comparison, not isolated Transformer or soft-label effect",
+  "architecture": "one GRU128 on 60x59 states, past requested actions and realized rewards; action MLP; deterministic candidate features; current intent and recursive return",
+  "teacher": "existing per-seed D2 simulator branches; frozen MD continuation; no new training branches",
+  "target": "argmax legal weighted train-normalized v3 returns; weights .4/.3/.2/.1; first maximum on ties",
+  "warm_epochs": 30,
+  "joint_epochs": 20,
+  "batch": 512,
+  "d2_batch": 256,
+  "warm_lr": 0.0003,
+  "joint_lr": 0.0003,
+  "weight_decay": 0.0001,
+  "d2_weight": 0.15,
+  "max_actor_train": 12000,
+  "max_actor_val": 3000,
+  "actor_loss": "same scenario, class .7/.9/1.5/1.3/.9 and switching 1.25 weights as parent D2 BC; no critic guidance",
+  "d2_anchor_weight": "1 + 1.5*(preferred != current); only multiple-legal anchors",
+  "selection": "20 joint checkpoints, original 20 validation environments, mean v3 pure return; earlier epoch on ties",
+  "selection_difference": "parent frozen full selected with gated-v3; new simple has no consequence gate, selected pure-v3; not isolated architecture ablation",
+  "learning_rate_reason": "fresh small network fixed standard AdamW rate, not inherited fine-tuning rate 3e-5; no test tuning",
+  "budget": "same D2 information and shared logs available; bootstrap consequence supervision and parent critic pretraining absent; explicitly not equal total compute",
+  "confirmation": {
+    "environments": 100,
+    "strata": 20,
+    "per_stratum": 5,
+    "env_seed_base": 117100000,
+    "traj_seed_base": 117200000,
+    "steps": 450
+  },
+  "primary": "full minus simple v4 score, 95% crossed stratified bootstrap, 20000 samples",
+  "secondary": [
+    "v3_return",
+    "qos_rate",
+    "hard_rate",
+    "physical_outage_rate",
+    "expense",
+    "requested_switches",
+    "completed_handovers",
+    "max_service_failure_s"
+  ],
+  "statistics": "same environments paired; model seed axes independently resampled because fresh architecture/init; paired-index bootstrap as sensitivity only",
+  "failure": "stop and report all failures; no seed removal; do not tune on confirmation",
+  "scope": "new local experiment runtime, parent assets read only; not a new sealed parent run"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "availability_weighted_20261202",
+  "status": "proposal",
+  "weights": {
+    "physical_outage": 0.50,
+    "available_hard_failure": 0.18,
+    "available_soft_failure": 0.07,
+    "excess_service_gap": 0.15,
+    "budget_adjusted_cost": 0.10
+  },
+  "cost_saturation_budget_multiple": 2.0,
+  "availability_weight_sensitivity": [0.4, 0.6]
+}

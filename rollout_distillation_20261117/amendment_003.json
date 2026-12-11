@@ -1,0 +1,48 @@
+{
+  "reason": "Batch pure policy forward only; environment histories and RNG stay separate; unchanged mathematical policy, label, model and validation criterion",
+  "prior_freeze_sha256": "f35ca58009a89bd52c964547d2589b2b37cf62504037e172344d88559f182b5e",
+  "changes": {
+    "rollout_distillation_20261117\\batched_rollout.py": {
+      "old": null,
+      "new": "fcdd5a986fdc714afb73c739d98607e33110bd3380cbcf2eb952e666c884f18b"
+    },
+    "rollout_distillation_20261117\\select_checkpoint.py": {
+      "old": "7c087dd8c50c20aef66734bef21b8b51386fd61c5f488d9e4acfac2d3c2eebe2",
+      "new": "6a4f1408715e71cf5a3533a98c9f52b637de4c471fc2337418340de85c3f80e6"
+    },
+    "rollout_distillation_20261117\\evaluate.py": {
+      "old": "26549e0d1308f868c57382dbeedc21041b4729e7e82225f284047f8cffd6d87e",
+      "new": "5bba20b36c669d4239a1e94dc4a1788130eb4da3deaf4b0ce441edebf9a2be93"
+    },
+    "rollout_distillation_20261117\\run_pipeline.py": {
+      "old": "95019bac3507771acb14f23f24a1698741b960dfa0ac17bcfa66544d705af275",
+      "new": "bb6c7c4694e8755f59d725013fb3e2df78d98ccba8f85df37ed1b051dfe392ca"
+    },
+    "rollout_distillation_20261117\\README.md": {
+      "old": "0a09194471a0e1d50f7336437af7cb744d96870fdf6415f3fbb1ea53338c2720",
+      "new": "a648dfa727ecca0ee57a248c7003323e25f77444c521d301fcd668034fabb1b2"
+    },
+    "rollout_distillation_20261117\\test_batch.py": {
+      "old": null,
+      "new": "1e8315893702e33e97c063e541eee61958ee67e75fd2312da9567a5559f34c53"
+    }
+  },
+  "confirmation_not_started": true,
+  "acceptance": {
+    "passed": true,
+    "methods": {
+      "RG-MD-ICDT": true,
+      "Simple-GRU-Rollout": true
+    },
+    "environments": [
+      106100000,
+      106100020,
+      106100100
+    ],
+    "steps_per_method": 1350,
+    "elapsed_s": 13.610211600000184,
+    "tolerance": 1e-08
+  },
+  "old_validation_cache_retained": "models/seed_*/validation",
+  "new_validation_cache": "models/seed_*/validation_batched"
+}

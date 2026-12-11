@@ -1,0 +1,9 @@
+{
+  "original_run": "C:\\Users\\PRTS\\Documents\\海上多模通信仿真与算法\\experiment_systems\\service_v3_8\\runs\\v38_stage_c_100env_20261004",
+  "original_system": "C:\\Users\\PRTS\\Documents\\海上多模通信仿真与算法\\experiment_systems\\service_v3_8",
+  "reference_clone": "D:\\多模通信选网算法最终版本\\formal_validation_20261006\\sealed_system\\runs\\reference_v38",
+  "cloned_runtime_unchanged": true,
+  "reference_files": 204,
+  "reference_bytes": 521131646,
+  "user_authorization": "2026-10-06 six-stage verification request"
+}

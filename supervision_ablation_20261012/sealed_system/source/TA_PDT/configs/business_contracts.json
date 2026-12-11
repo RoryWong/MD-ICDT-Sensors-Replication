@@ -1,0 +1,18 @@
+{
+  "version": "business_contracts_v3_20260930",
+  "units": {"budget_rate": "abstract cost credits per minute of selected-link occupancy", "max_gap_s": "seconds of consecutive QoS failure, NOT packet delay"},
+  "evidence_status": "All numerical budgets, gap tolerances and switch charges below are preregistered engineering assumptions. Literature supports the distinctions, not these exact numbers.",
+  "profiles": {
+    "video_streaming": {"budget_rate": 0.55, "max_gap_s": 2.0, "switch_charge": 0.10, "cost_weight": 0.15},
+    "voice_call": {"budget_rate": 0.50, "max_gap_s": 0.5, "switch_charge": 0.15, "cost_weight": 0.22},
+    "sensor_data": {"budget_rate": 0.15, "max_gap_s": 60.0, "switch_charge": 0.02, "cost_weight": 0.40},
+    "file_transfer": {"budget_rate": 0.35, "max_gap_s": 30.0, "switch_charge": 0.03, "cost_weight": 0.25},
+    "safety_message": {"budget_rate": 1.00, "max_gap_s": 1.0, "switch_charge": 0.12, "cost_weight": 0.02}
+  },
+  "cost_rates": {"LTE": 0.40, "SAT_LEO": 0.75, "SAT_GEO": 0.90, "LoRa": 0.10, "VHF": 0.05},
+  "accounting": "Expense c*step_s/60 even when the selected link is degraded; allowed budget b*step_s/60; no service blackout at budget exhaustion. Report episode overspend and per-step rate excess separately.",
+  "continuity": "Run length of consecutive actual QoS failures; reset only on QoS recovery or a new declared intent segment. A switch without QoS failure is not an interruption.",
+  "sensitivity_factors": [0.5, 1.0, 2.0],
+  "simulation_step_s": 2.0,
+  "resolution_warning": "0.5s voice and 1s safety tolerances are below simulation resolution. Any full failed step exceeds them, but sub-step failures cannot be measured; no sub-second compliance claim."
+}

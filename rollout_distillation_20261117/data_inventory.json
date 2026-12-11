@@ -1,0 +1,72 @@
+[
+  {
+    "seed": 0,
+    "split": "train",
+    "anchors": 800,
+    "environment_count": 100,
+    "branch_steps": 600000
+  },
+  {
+    "seed": 0,
+    "split": "val",
+    "anchors": 160,
+    "environment_count": 20,
+    "branch_steps": 120000
+  },
+  {
+    "seed": 7,
+    "split": "train",
+    "anchors": 800,
+    "environment_count": 100,
+    "branch_steps": 600000
+  },
+  {
+    "seed": 7,
+    "split": "val",
+    "anchors": 160,
+    "environment_count": 20,
+    "branch_steps": 120000
+  },
+  {
+    "seed": 42,
+    "split": "train",
+    "anchors": 800,
+    "environment_count": 100,
+    "branch_steps": 600000
+  },
+  {
+    "seed": 42,
+    "split": "val",
+    "anchors": 160,
+    "environment_count": 20,
+    "branch_steps": 120000
+  },
+  {
+    "seed": 101,
+    "split": "train",
+    "anchors": 800,
+    "environment_count": 100,
+    "branch_steps": 600000
+  },
+  {
+    "seed": 101,
+    "split": "val",
+    "anchors": 160,
+    "environment_count": 20,
+    "branch_steps": 120000
+  },
+  {
+    "seed": 202,
+    "split": "train",
+    "anchors": 800,
+    "environment_count": 100,
+    "branch_steps": 600000
+  },
+  {
+    "seed": 202,
+    "split": "val",
+    "anchors": 160,
+    "environment_count": 20,
+    "branch_steps": 120000
+  }
+]

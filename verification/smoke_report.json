@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "environment": {
+    "os": "Windows",
+    "python": "3.10.19",
+    "torch": "2.5.1+cu121",
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER"
+  },
+  "copied_files_checked_against_original": 2245,
+  "source_files_unchanged_and_separately_copied": true,
+  "original_manuscript_sha256": "2bf3aa078fb1d8f7e6702e4a2cb4969d083e99b119d3b5f206e0812ff116bf1c",
+  "adapted_python_entrypoints": [
+    "source/dual_link/experiments/export_results.py",
+    "source/dual_link/experiments/plot_manuscript.py",
+    "source/dual_link/experiments/run_dual_link.py",
+    "source/dual_link/experiments/run_suite.py"
+  ],
+  "evaluation": {
+    "scope": "seed 0, two 80-second environments per condition",
+    "episodes_by_group": {
+      "A": 14,
+      "B": 6,
+      "C": 4,
+      "D": 28
+    },
+    "new_closed_loop_episodes": 44,
+    "fixed_trajectory_replays": 8,
+    "convergence_gates_passed": 10,
+    "timing_unit_tests_passed": 7,
+    "outputs": "历史版本/实验运行/双链路切换重评_20261203/validation"
+  },
+  "frozen_models": {
+    "method_seed_registrations_checked": 45,
+    "distinct_checkpoint_files": 40
+  },
+  "isolated_cpu_check": {
+    "original_tree_python_file_access_blocked": true,
+    "A_main_episodes": 8,
+    "d2_unit_tests_passed": 7,
+    "score_summary_exported": true
+  },
+  "adaptation_training": {
+    "gradient_epochs": 1,
+    "training_environments": 4,
+    "validation_environments": 2,
+    "receipt": "历史版本/实验运行/双链路模型训练/runs/smoke/passed.json"
+  },
+  "archived_results": {
+    "closed_loop_episodes_audited": 6200,
+    "fixed_trajectory_replays_audited": 240,
+    "receipt": "doc/实验结果/双链路切换重评_20261203/results/full_audit.json",
+    "tables_regenerated": true
+  },
+  "figures": {
+    "statistical_figures_regenerated": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "plot_csvs_byte_identical": 4,
+    "english_pngs_exact_from_manuscript": 8,
+    "editable_english_slides_regenerated": 8
+  },
+  "full_evaluation_or_retraining_rerun": false
+}

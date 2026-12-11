@@ -1,0 +1,18 @@
+{
+  "version": "mdict_dual_link_adaptation_r0_v1",
+  "reward": "event_integrated_service_v3",
+  "model_seeds": [0, 7, 42, 101, 202],
+  "seed_ranges": {
+    "smoke_train": [126310000, 126311000],
+    "smoke_val": [126312000, 126313000],
+    "train": [126320000, 126321000],
+    "val": [126322000, 126323000],
+    "test": [126324000, 126325000]
+  },
+  "horizon_steps": [15, 30, 90, 150],
+  "discount": 0.99,
+  "anchors_per_environment": 4,
+  "smoke_anchors": 2,
+  "epochs": 8,
+  "availability_margin_pp": 0.5
+}

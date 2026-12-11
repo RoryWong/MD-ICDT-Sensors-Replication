@@ -1,0 +1,8 @@
+# Install the matching PyTorch 2.5.1 wheel separately. See README.md.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.2
+matplotlib==3.10.8
+Pillow==12.1.1
+PyYAML==6.0.3
+scikit-learn==1.7.2

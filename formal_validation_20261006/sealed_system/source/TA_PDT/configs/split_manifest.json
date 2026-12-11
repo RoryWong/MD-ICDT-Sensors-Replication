@@ -1,0 +1,673 @@
+{
+  "manifest_version": "1.0",
+  "date": "2026-09-30",
+  "run": "run_01",
+  "status": "frozen_design_NOT_generated",
+  "protocol": "maritime_service_v3_20260930",
+  "seed_scheme": {
+    "cell": "business_index*3 + scenario_index (0..14)",
+    "env_seed": "base_env + cell*10 + replica",
+    "traj_seed": "base_traj + cell*10 + replica",
+    "note": "deterministic, collision-free across train/val/dev/locked namespaces; proposed for service_v3_1 freeze"
+  },
+  "businesses": [
+    "video_streaming",
+    "voice_call",
+    "sensor_data",
+    "file_transfer",
+    "safety_message"
+  ],
+  "scenarios": [
+    "coastal_nominal",
+    "open_sea_variable",
+    "heavy_weather_partial_obs"
+  ],
+  "train": {
+    "n_envs": 30,
+    "base_env": 40000000,
+    "base_traj": 50000000,
+    "n_replicas": 2,
+    "envs": [
+      {
+        "env_id": "coastal_nominal__video_streaming__rep00",
+        "stable_id": "coastal_nominal__video_streaming__rep00",
+        "scenario": "coastal_nominal",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000000,
+        "traj_seed": 50000000
+      },
+      {
+        "env_id": "coastal_nominal__video_streaming__rep01",
+        "stable_id": "coastal_nominal__video_streaming__rep01",
+        "scenario": "coastal_nominal",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000001,
+        "traj_seed": 50000001
+      },
+      {
+        "env_id": "open_sea_variable__video_streaming__rep00",
+        "stable_id": "open_sea_variable__video_streaming__rep00",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000010,
+        "traj_seed": 50000010
+      },
+      {
+        "env_id": "open_sea_variable__video_streaming__rep01",
+        "stable_id": "open_sea_variable__video_streaming__rep01",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000011,
+        "traj_seed": 50000011
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__video_streaming__rep00",
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000020,
+        "traj_seed": 50000020
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__video_streaming__rep01",
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep01",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000021,
+        "traj_seed": 50000021
+      },
+      {
+        "env_id": "coastal_nominal__voice_call__rep00",
+        "stable_id": "coastal_nominal__voice_call__rep00",
+        "scenario": "coastal_nominal",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000030,
+        "traj_seed": 50000030
+      },
+      {
+        "env_id": "coastal_nominal__voice_call__rep01",
+        "stable_id": "coastal_nominal__voice_call__rep01",
+        "scenario": "coastal_nominal",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000031,
+        "traj_seed": 50000031
+      },
+      {
+        "env_id": "open_sea_variable__voice_call__rep00",
+        "stable_id": "open_sea_variable__voice_call__rep00",
+        "scenario": "open_sea_variable",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000040,
+        "traj_seed": 50000040
+      },
+      {
+        "env_id": "open_sea_variable__voice_call__rep01",
+        "stable_id": "open_sea_variable__voice_call__rep01",
+        "scenario": "open_sea_variable",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000041,
+        "traj_seed": 50000041
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__voice_call__rep00",
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000050,
+        "traj_seed": 50000050
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__voice_call__rep01",
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep01",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000051,
+        "traj_seed": 50000051
+      },
+      {
+        "env_id": "coastal_nominal__sensor_data__rep00",
+        "stable_id": "coastal_nominal__sensor_data__rep00",
+        "scenario": "coastal_nominal",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000060,
+        "traj_seed": 50000060
+      },
+      {
+        "env_id": "coastal_nominal__sensor_data__rep01",
+        "stable_id": "coastal_nominal__sensor_data__rep01",
+        "scenario": "coastal_nominal",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000061,
+        "traj_seed": 50000061
+      },
+      {
+        "env_id": "open_sea_variable__sensor_data__rep00",
+        "stable_id": "open_sea_variable__sensor_data__rep00",
+        "scenario": "open_sea_variable",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000070,
+        "traj_seed": 50000070
+      },
+      {
+        "env_id": "open_sea_variable__sensor_data__rep01",
+        "stable_id": "open_sea_variable__sensor_data__rep01",
+        "scenario": "open_sea_variable",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000071,
+        "traj_seed": 50000071
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__sensor_data__rep00",
+        "stable_id": "heavy_weather_partial_obs__sensor_data__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000080,
+        "traj_seed": 50000080
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__sensor_data__rep01",
+        "stable_id": "heavy_weather_partial_obs__sensor_data__rep01",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000081,
+        "traj_seed": 50000081
+      },
+      {
+        "env_id": "coastal_nominal__file_transfer__rep00",
+        "stable_id": "coastal_nominal__file_transfer__rep00",
+        "scenario": "coastal_nominal",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000090,
+        "traj_seed": 50000090
+      },
+      {
+        "env_id": "coastal_nominal__file_transfer__rep01",
+        "stable_id": "coastal_nominal__file_transfer__rep01",
+        "scenario": "coastal_nominal",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000091,
+        "traj_seed": 50000091
+      },
+      {
+        "env_id": "open_sea_variable__file_transfer__rep00",
+        "stable_id": "open_sea_variable__file_transfer__rep00",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000100,
+        "traj_seed": 50000100
+      },
+      {
+        "env_id": "open_sea_variable__file_transfer__rep01",
+        "stable_id": "open_sea_variable__file_transfer__rep01",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000101,
+        "traj_seed": 50000101
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__file_transfer__rep00",
+        "stable_id": "heavy_weather_partial_obs__file_transfer__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000110,
+        "traj_seed": 50000110
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__file_transfer__rep01",
+        "stable_id": "heavy_weather_partial_obs__file_transfer__rep01",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000111,
+        "traj_seed": 50000111
+      },
+      {
+        "env_id": "coastal_nominal__safety_message__rep00",
+        "stable_id": "coastal_nominal__safety_message__rep00",
+        "scenario": "coastal_nominal",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000120,
+        "traj_seed": 50000120
+      },
+      {
+        "env_id": "coastal_nominal__safety_message__rep01",
+        "stable_id": "coastal_nominal__safety_message__rep01",
+        "scenario": "coastal_nominal",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000121,
+        "traj_seed": 50000121
+      },
+      {
+        "env_id": "open_sea_variable__safety_message__rep00",
+        "stable_id": "open_sea_variable__safety_message__rep00",
+        "scenario": "open_sea_variable",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000130,
+        "traj_seed": 50000130
+      },
+      {
+        "env_id": "open_sea_variable__safety_message__rep01",
+        "stable_id": "open_sea_variable__safety_message__rep01",
+        "scenario": "open_sea_variable",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000131,
+        "traj_seed": 50000131
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__safety_message__rep00",
+        "stable_id": "heavy_weather_partial_obs__safety_message__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 40000140,
+        "traj_seed": 50000140
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__safety_message__rep01",
+        "stable_id": "heavy_weather_partial_obs__safety_message__rep01",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 1,
+        "env_seed": 40000141,
+        "traj_seed": 50000141
+      }
+    ]
+  },
+  "val": {
+    "n_envs": 15,
+    "base_env": 60000000,
+    "base_traj": 70000000,
+    "n_replicas": 1,
+    "envs": [
+      {
+        "env_id": "coastal_nominal__video_streaming__rep00",
+        "stable_id": "coastal_nominal__video_streaming__rep00",
+        "scenario": "coastal_nominal",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000000,
+        "traj_seed": 70000000
+      },
+      {
+        "env_id": "open_sea_variable__video_streaming__rep00",
+        "stable_id": "open_sea_variable__video_streaming__rep00",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000010,
+        "traj_seed": 70000010
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__video_streaming__rep00",
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000020,
+        "traj_seed": 70000020
+      },
+      {
+        "env_id": "coastal_nominal__voice_call__rep00",
+        "stable_id": "coastal_nominal__voice_call__rep00",
+        "scenario": "coastal_nominal",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000030,
+        "traj_seed": 70000030
+      },
+      {
+        "env_id": "open_sea_variable__voice_call__rep00",
+        "stable_id": "open_sea_variable__voice_call__rep00",
+        "scenario": "open_sea_variable",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000040,
+        "traj_seed": 70000040
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__voice_call__rep00",
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000050,
+        "traj_seed": 70000050
+      },
+      {
+        "env_id": "coastal_nominal__sensor_data__rep00",
+        "stable_id": "coastal_nominal__sensor_data__rep00",
+        "scenario": "coastal_nominal",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000060,
+        "traj_seed": 70000060
+      },
+      {
+        "env_id": "open_sea_variable__sensor_data__rep00",
+        "stable_id": "open_sea_variable__sensor_data__rep00",
+        "scenario": "open_sea_variable",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000070,
+        "traj_seed": 70000070
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__sensor_data__rep00",
+        "stable_id": "heavy_weather_partial_obs__sensor_data__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000080,
+        "traj_seed": 70000080
+      },
+      {
+        "env_id": "coastal_nominal__file_transfer__rep00",
+        "stable_id": "coastal_nominal__file_transfer__rep00",
+        "scenario": "coastal_nominal",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000090,
+        "traj_seed": 70000090
+      },
+      {
+        "env_id": "open_sea_variable__file_transfer__rep00",
+        "stable_id": "open_sea_variable__file_transfer__rep00",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000100,
+        "traj_seed": 70000100
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__file_transfer__rep00",
+        "stable_id": "heavy_weather_partial_obs__file_transfer__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000110,
+        "traj_seed": 70000110
+      },
+      {
+        "env_id": "coastal_nominal__safety_message__rep00",
+        "stable_id": "coastal_nominal__safety_message__rep00",
+        "scenario": "coastal_nominal",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000120,
+        "traj_seed": 70000120
+      },
+      {
+        "env_id": "open_sea_variable__safety_message__rep00",
+        "stable_id": "open_sea_variable__safety_message__rep00",
+        "scenario": "open_sea_variable",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000130,
+        "traj_seed": 70000130
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__safety_message__rep00",
+        "stable_id": "heavy_weather_partial_obs__safety_message__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 60000140,
+        "traj_seed": 70000140
+      }
+    ]
+  },
+  "dev": {
+    "n_envs": 15,
+    "base_env": 80000000,
+    "base_traj": 90000000,
+    "n_replicas": 1,
+    "envs": [
+      {
+        "env_id": "coastal_nominal__video_streaming__rep00",
+        "stable_id": "coastal_nominal__video_streaming__rep00",
+        "scenario": "coastal_nominal",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000000,
+        "traj_seed": 90000000
+      },
+      {
+        "env_id": "open_sea_variable__video_streaming__rep00",
+        "stable_id": "open_sea_variable__video_streaming__rep00",
+        "scenario": "open_sea_variable",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000010,
+        "traj_seed": 90000010
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__video_streaming__rep00",
+        "stable_id": "heavy_weather_partial_obs__video_streaming__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "video_streaming",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000020,
+        "traj_seed": 90000020
+      },
+      {
+        "env_id": "coastal_nominal__voice_call__rep00",
+        "stable_id": "coastal_nominal__voice_call__rep00",
+        "scenario": "coastal_nominal",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000030,
+        "traj_seed": 90000030
+      },
+      {
+        "env_id": "open_sea_variable__voice_call__rep00",
+        "stable_id": "open_sea_variable__voice_call__rep00",
+        "scenario": "open_sea_variable",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000040,
+        "traj_seed": 90000040
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__voice_call__rep00",
+        "stable_id": "heavy_weather_partial_obs__voice_call__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "voice_call",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000050,
+        "traj_seed": 90000050
+      },
+      {
+        "env_id": "coastal_nominal__sensor_data__rep00",
+        "stable_id": "coastal_nominal__sensor_data__rep00",
+        "scenario": "coastal_nominal",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000060,
+        "traj_seed": 90000060
+      },
+      {
+        "env_id": "open_sea_variable__sensor_data__rep00",
+        "stable_id": "open_sea_variable__sensor_data__rep00",
+        "scenario": "open_sea_variable",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000070,
+        "traj_seed": 90000070
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__sensor_data__rep00",
+        "stable_id": "heavy_weather_partial_obs__sensor_data__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "sensor_data",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000080,
+        "traj_seed": 90000080
+      },
+      {
+        "env_id": "coastal_nominal__file_transfer__rep00",
+        "stable_id": "coastal_nominal__file_transfer__rep00",
+        "scenario": "coastal_nominal",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000090,
+        "traj_seed": 90000090
+      },
+      {
+        "env_id": "open_sea_variable__file_transfer__rep00",
+        "stable_id": "open_sea_variable__file_transfer__rep00",
+        "scenario": "open_sea_variable",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000100,
+        "traj_seed": 90000100
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__file_transfer__rep00",
+        "stable_id": "heavy_weather_partial_obs__file_transfer__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "file_transfer",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000110,
+        "traj_seed": 90000110
+      },
+      {
+        "env_id": "coastal_nominal__safety_message__rep00",
+        "stable_id": "coastal_nominal__safety_message__rep00",
+        "scenario": "coastal_nominal",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000120,
+        "traj_seed": 90000120
+      },
+      {
+        "env_id": "open_sea_variable__safety_message__rep00",
+        "stable_id": "open_sea_variable__safety_message__rep00",
+        "scenario": "open_sea_variable",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000130,
+        "traj_seed": 90000130
+      },
+      {
+        "env_id": "heavy_weather_partial_obs__safety_message__rep00",
+        "stable_id": "heavy_weather_partial_obs__safety_message__rep00",
+        "scenario": "heavy_weather_partial_obs",
+        "business": "safety_message",
+        "business_schedule": "fixed",
+        "replica": 0,
+        "env_seed": 80000140,
+        "traj_seed": 90000140
+      }
+    ]
+  },
+  "locked_test": {
+    "status": "reserved_not_opened",
+    "base_env": 99000000,
+    "base_traj": 99500000
+  },
+  "model_seeds": {
+    "pilot": [
+      0,
+      7,
+      42
+    ],
+    "scale_up": [
+      0,
+      7,
+      42,
+      101,
+      202
+    ]
+  },
+  "shared_env_contract": "all model seeds share the same frozen env list; no per-model weather",
+  "coverage_requirements": [
+    "static business (pilot grid) and dynamic business (dev eval) both recorded as actual coverage",
+    "single/multi reachable link tiers and event types recorded, not inferred from scenario name"
+  ]
+}

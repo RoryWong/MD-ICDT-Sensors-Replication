@@ -1,0 +1,23 @@
+{
+  "reason": "Resource scheduling only: process-isolated parallel seeds; unique atomic temp paths; no method, validation criterion or confirmation change",
+  "prior_freeze_sha256": "95c13aeefc101c58d5d844466a4d5700397eecf12a0d0346bce301d2117f13ea",
+  "changes": {
+    "rollout_distillation_20261117\\common.py": {
+      "old": "d594c96d65d317c6839c401628dae384ffda854a8f6ab3f1ff7ffdee5592111f",
+      "new": "29849bf5887a7f1964d34e025ec6bff9122548843a19da84b525d1789b95975f"
+    },
+    "rollout_distillation_20261117\\evaluate.py": {
+      "old": "f052b7d477d27d1090787354a9b86c659cc432378f4b0e2e24be5990c81bb70d",
+      "new": "26549e0d1308f868c57382dbeedc21041b4729e7e82225f284047f8cffd6d87e"
+    },
+    "rollout_distillation_20261117\\run_pipeline.py": {
+      "old": "4ffdebbb99a8a3c599445b34fc2782bc9386a5a7aaf4081cfe37ef138b0d4f83",
+      "new": "95019bac3507771acb14f23f24a1698741b960dfa0ac17bcfa66544d705af275"
+    },
+    "rollout_distillation_20261117\\README.md": {
+      "old": "38e6a4243226dd1c44f30c7380189230208b45aa252bbabfd3a0a507f29da156",
+      "new": "0a09194471a0e1d50f7336437af7cb744d96870fdf6415f3fbb1ea53338c2720"
+    }
+  },
+  "confirmation_not_started": true
+}

@@ -1,0 +1,74 @@
+{
+  "name": "event_driven_score_validation_20261202",
+  "methods": [
+    "TOPSIS",
+    "Vanilla-DQN",
+    "Vanilla-DT",
+    "RG-MD-ICDT",
+    "RG-no-explicit-intent",
+    "RG-no-D2",
+    "RG-gated"
+  ],
+  "seeds": [
+    0,
+    7,
+    42,
+    101,
+    202
+  ],
+  "environments": 100,
+  "env_seed_base": 126211000,
+  "traj_seed_base": 126212000,
+  "duration_s": 900,
+  "decision_s": 2,
+  "native_physics_s": 2,
+  "primary_mesh_s": 0.125,
+  "comparison_mesh_s": 0.25,
+  "pulse_rates_per_link_minute": [
+    1,
+    3
+  ],
+  "pulse_durations_s": [
+    0.3,
+    0.8,
+    1.2
+  ],
+  "phase_seed": 2026120201,
+  "pulse_seed": 2026120202,
+  "bootstrap_seed": 2026120203,
+  "bootstrap_draws": 20000,
+  "convergence_gate_episodes": 10,
+  "convergence_gate_mean_pp": 0.1,
+  "convergence_gate_max_pp": 0.5,
+  "suite": "A",
+  "seed_groups": {
+    "RG-MD-ICDT": "md",
+    "RG-no-explicit-intent": "md",
+    "RG-no-D2": "md",
+    "RG-gated": "md"
+  },
+  "primary_intervals": {
+    "TOPSIS": {
+      "physical_availability_pct": 0.975,
+      "proposed_score": 0.975
+    }
+  },
+  "phases": {
+    "main": [
+      "TOPSIS",
+      "Vanilla-DQN",
+      "Vanilla-DT",
+      "RG-MD-ICDT"
+    ],
+    "ablations": [
+      "RG-no-explicit-intent",
+      "RG-no-D2",
+      "RG-gated"
+    ]
+  },
+  "record_policy_steps": true,
+  "descriptive_only": false,
+  "group_condition": "baseline",
+  "hypothesis": "evaluation_only",
+  "handover_execution": "source_until_target_established"
+}

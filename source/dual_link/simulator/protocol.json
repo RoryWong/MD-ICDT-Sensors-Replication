@@ -1,0 +1,22 @@
+{
+  "name": "event_driven_score_validation_20261202",
+  "methods": ["TOPSIS", "Vanilla-DQN", "Vanilla-DT", "RG-MD-ICDT"],
+  "seeds": [0, 7, 42, 101, 202],
+  "environments": 100,
+  "env_seed_base": 126211000,
+  "traj_seed_base": 126212000,
+  "duration_s": 900,
+  "decision_s": 2,
+  "native_physics_s": 2,
+  "primary_mesh_s": 0.125,
+  "comparison_mesh_s": 0.25,
+  "pulse_rates_per_link_minute": [1, 3],
+  "pulse_durations_s": [0.3, 0.8, 1.2],
+  "phase_seed": 2026120201,
+  "pulse_seed": 2026120202,
+  "bootstrap_seed": 2026120203,
+  "bootstrap_draws": 20000,
+  "convergence_gate_episodes": 10,
+  "convergence_gate_mean_pp": 0.1,
+  "convergence_gate_max_pp": 0.5
+}

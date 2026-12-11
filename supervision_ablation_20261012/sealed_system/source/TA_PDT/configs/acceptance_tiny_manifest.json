@@ -1,0 +1,44 @@
+{
+  "manifest_version": "service_v3_4_acceptance_tiny_20261001",
+  "date": "2026-10-01",
+  "status": "acceptance_smoke",
+  "protocol_id": "maritime_service_v3_1_20260930",
+  "seed_scheme": "acceptance_tiny_namespace_90000000",
+  "businesses": ["video_streaming", "voice_call", "sensor_data", "file_transfer", "safety_message"],
+  "scenarios": ["coastal_nominal", "open_sea_variable", "heavy_weather_partial_obs"],
+  "dynamic_business": {
+    "note": "pre-frozen schedule shared by all algorithms; initial business is the label, full sequence stored per env",
+    "sequence": [
+      {"start_step": 0, "business": "video_streaming"},
+      {"start_step": 150, "business": "voice_call"},
+      {"start_step": 300, "business": "sensor_data"}
+    ]
+  },
+  "model_seeds": [0],
+  "shared_env_contract": "fixed business schedule (fixed/dynamic) per family; env/traj seeds disjoint across train/val/dev",
+  "train": {
+    "base_env": 90000000,
+    "envs": [
+      {"stable_id": "open_sea_variable__safety_message__rep00_fixed", "scenario": "open_sea_variable", "business": "safety_message", "business_schedule": "fixed", "replica": 0, "env_seed": 90000000, "traj_seed": 91000000},
+      {"stable_id": "heavy_weather_partial_obs__file_transfer__rep00_fixed", "scenario": "heavy_weather_partial_obs", "business": "file_transfer", "business_schedule": "fixed", "replica": 0, "env_seed": 90000001, "traj_seed": 91000001},
+      {"stable_id": "open_sea_variable__video_streaming__rep00_dyn", "scenario": "open_sea_variable", "business": "video_streaming", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "video_streaming"}, {"start_step": 150, "business": "voice_call"}, {"start_step": 300, "business": "sensor_data"}], "replica": 0, "env_seed": 90000002, "traj_seed": 91000002},
+      {"stable_id": "heavy_weather_partial_obs__voice_call__rep00_dyn", "scenario": "heavy_weather_partial_obs", "business": "voice_call", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "voice_call"}, {"start_step": 150, "business": "sensor_data"}, {"start_step": 300, "business": "video_streaming"}], "replica": 0, "env_seed": 90000003, "traj_seed": 91000003}
+    ]
+  },
+  "val": {
+    "base_env": 90000100,
+    "envs": [
+      {"stable_id": "coastal_nominal__sensor_data__rep00_fixed", "scenario": "coastal_nominal", "business": "sensor_data", "business_schedule": "fixed", "replica": 0, "env_seed": 90000100, "traj_seed": 91000100},
+      {"stable_id": "open_sea_variable__file_transfer__rep00_dyn", "scenario": "open_sea_variable", "business": "file_transfer", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "file_transfer"}, {"start_step": 150, "business": "safety_message"}, {"start_step": 300, "business": "video_streaming"}], "replica": 0, "env_seed": 90000101, "traj_seed": 91000101}
+    ]
+  },
+  "dev": {
+    "base_env": 90000200,
+    "envs": [
+      {"stable_id": "open_sea_variable__video_streaming__rep00_dyn", "scenario": "open_sea_variable", "business": "video_streaming", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "video_streaming"}, {"start_step": 150, "business": "voice_call"}, {"start_step": 300, "business": "sensor_data"}], "replica": 0, "env_seed": 90000200, "traj_seed": 91000200},
+      {"stable_id": "heavy_weather_partial_obs__voice_call__rep00_dyn", "scenario": "heavy_weather_partial_obs", "business": "voice_call", "business_schedule": "dynamic", "business_sequence": [{"start_step": 0, "business": "voice_call"}, {"start_step": 150, "business": "sensor_data"}, {"start_step": 300, "business": "video_streaming"}], "replica": 0, "env_seed": 90000201, "traj_seed": 91000201},
+      {"stable_id": "open_sea_variable__safety_message__rep00_fixed", "scenario": "open_sea_variable", "business": "safety_message", "business_schedule": "fixed", "replica": 0, "env_seed": 90000202, "traj_seed": 91000202},
+      {"stable_id": "heavy_weather_partial_obs__file_transfer__rep00_fixed", "scenario": "heavy_weather_partial_obs", "business": "file_transfer", "business_schedule": "fixed", "replica": 0, "env_seed": 90000203, "traj_seed": 91000203}
+    ]
+  }
+}

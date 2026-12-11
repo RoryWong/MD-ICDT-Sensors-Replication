@@ -1,0 +1,99 @@
+{
+  "weight_inventory": [
+    {
+      "arm": "RG-MD-ICDT",
+      "seed": 0,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\imported_reference\\d2C_s0_e20\\best_d2_selected.pt",
+      "sha256": "6b0d2e3891d5faadb75c371252f6b5e28d86102eb7df9bd321563fc300a8800c"
+    },
+    {
+      "arm": "RG-single-soft",
+      "seed": 0,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\single_soft_s0_e20\\best_d2_selected.pt",
+      "sha256": "ce8c3f394583240464af8d5f0ed7033d2a8de5c3d30e0477ec9a06a6c784d931"
+    },
+    {
+      "arm": "RG-multi-hard",
+      "seed": 0,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\multi_hard_s0_e20\\best_d2_selected.pt",
+      "sha256": "1cf9904ec165032676f5ddc098cf8b43bda9b9b49d2315fe511dbd92b3c9e7c7"
+    },
+    {
+      "arm": "RG-MD-ICDT",
+      "seed": 7,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\imported_reference\\d2C_s7_e20\\best_d2_selected.pt",
+      "sha256": "358de12afe0da0e2275d4bbe2d51d9db1723e987a4d27f0c2ef8687ab2c7b7f1"
+    },
+    {
+      "arm": "RG-single-soft",
+      "seed": 7,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\single_soft_s7_e20\\best_d2_selected.pt",
+      "sha256": "d7ecca35bea6174468266a8344be8ab6661ae2a5b33c119ab02dc669242c7fcc"
+    },
+    {
+      "arm": "RG-multi-hard",
+      "seed": 7,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\multi_hard_s7_e20\\best_d2_selected.pt",
+      "sha256": "927678fa67e5b2e237ce29740515985564c0455bece56665057cfd2ac9271019"
+    },
+    {
+      "arm": "RG-MD-ICDT",
+      "seed": 42,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\imported_reference\\d2C_s42_e20\\best_d2_selected.pt",
+      "sha256": "006c7efa4acc51c1044d1115567f913769aedd67c494f4a9ffb04ddfe35f7a30"
+    },
+    {
+      "arm": "RG-single-soft",
+      "seed": 42,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\single_soft_s42_e20\\best_d2_selected.pt",
+      "sha256": "cd5891f2a74731ccd32b720c6537883c1175dcd0a41991a618a1439e39316823"
+    },
+    {
+      "arm": "RG-multi-hard",
+      "seed": 42,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\multi_hard_s42_e20\\best_d2_selected.pt",
+      "sha256": "03944ac999251dcce19515cfffa7ed52ef6e0efb393cecec27ddff1a23c7ab5f"
+    },
+    {
+      "arm": "RG-MD-ICDT",
+      "seed": 101,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\imported_full\\d2C_s101_e20\\best_d2_selected.pt",
+      "sha256": "878f8a886b0763764001ebf663e2c6138ac5b8055a00a960ca9d68e11082e81c"
+    },
+    {
+      "arm": "RG-single-soft",
+      "seed": 101,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\single_soft_s101_e20\\best_d2_selected.pt",
+      "sha256": "5e9bc99dab7f6c054660cde2c3a177bf566081088ac6c391f007b4686949ad20"
+    },
+    {
+      "arm": "RG-multi-hard",
+      "seed": 101,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\multi_hard_s101_e20\\best_d2_selected.pt",
+      "sha256": "26e1c9477b8511b1bd115ba4cc736602ab30a3d454a1cf54d4e29a046b7ce7ee"
+    },
+    {
+      "arm": "RG-MD-ICDT",
+      "seed": 202,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\imported_full\\d2C_s202_e20\\best_d2_selected.pt",
+      "sha256": "185097bd6cda1a6b95b27f09e4933a98bf2a37524d06ed9eab4bcec219aadaaa"
+    },
+    {
+      "arm": "RG-single-soft",
+      "seed": 202,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\single_soft_s202_e20\\best_d2_selected.pt",
+      "sha256": "dfd65db614821da5cd74a30726331f7e0a078285c90839b88d0a9e228f3de551"
+    },
+    {
+      "arm": "RG-multi-hard",
+      "seed": 202,
+      "path": "D:\\多模通信选网算法最终版本\\supervision_ablation_20261012\\sealed_system\\runs\\supervision_20261012\\multi_hard_s202_e20\\best_d2_selected.pt",
+      "sha256": "4824312f4f2d63d8f2df9e64322acafd082d078b0788bc80eaf256b7cc33f5ff"
+    }
+  ],
+  "evaluation_code": "178da3128d4650a38aa698c655a71f5fd7a6921d16439485f2449716dabbefde",
+  "replay_code": "840a22acd6776109208b954f678f24ca2530d7b380972dafaf09fbec9bdfebe8",
+  "external_score_code": "77fa47c5cb04caec281f4bc62e1dec8c9856991093378351946b65a787c7a86c",
+  "contract": "68ee1376338cc8d2f62f6a6a29236bdb2fda74cf8587ba9bed4e435d9153f09e",
+  "environment_manifest": "1171472935afb9a5eda19030690ad90c6a57a1eb9cbcc1afe77e8d79bced2ff4"
+}
